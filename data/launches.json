@@ -1,63 +1,8 @@
 {
-  "generated": "2026-11-30T08:34:00Z",
+  "generated": "2026-12-01T02:21:43Z",
   "sample": false,
   "count": 60,
   "results": [
-    {
-      "id": "d74afbc7-0de5-491c-be05-4e9c31f736ac",
-      "name": "Falcon 9 Block 5 | Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)",
-      "net": "2026-11-29T15:47:23Z",
-      "window_start": "2026-11-29T15:47:23Z",
-      "window_end": "2026-11-29T15:47:23Z",
-      "status": {
-        "abbrev": "Success",
-        "name": "Launch Successful",
-        "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s)."
-      },
-      "probability": 75,
-      "provider": "SpaceX",
-      "rocket": "Falcon 9 Block 5",
-      "mission": {
-        "name": "Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)",
-        "description": "This is the 25th flight of the Orbital ATK's uncrewed resupply spacecraft Cygnus and its 24th flight to the International Space Station under the Commercial Resupply Services contract with NASA.",
-        "type": "Resupply",
-        "orbit": "Low Earth Orbit"
-      },
-      "pad": {
-        "name": "Space Launch Complex 40",
-        "map_url": "https://www.google.com/maps?q=28.56194122,-80.57735736",
-        "latitude": 28.56194122,
-        "longitude": -80.57735736,
-        "location": {
-          "name": "Cape Canaveral SFS, FL, USA",
-          "country_code": "US"
-        }
-      },
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "webcasts": [
-        {
-          "title": "NASA's Northrop Grumman Commercial Resupply Services 25 Launch",
-          "url": "https://www.youtube.com/watch?v=p60kliiJUTs"
-        },
-        {
-          "title": "NASA’s Northrop Grumman Commercial Resupply Services 25 Launch",
-          "url": "https://plus.nasa.gov/scheduled-video/nasas-northrop-grumman-commercial-resupply-services-25-launch/"
-        },
-        {
-          "title": "NG-25 Mission",
-          "url": "https://x.com/i/broadcasts/2gqOaJVRyzQolq"
-        },
-        {
-          "title": "Watch Live: SpaceX Falcon 9 rocket launches Cygnus space station cargo ship from Cape Canaveral",
-          "url": "https://www.youtube.com/watch?v=qroRtpNHVFU"
-        },
-        {
-          "title": "SpaceX Launches Falcon 9 with CRS Cygnus NG-25",
-          "url": "https://www.youtube.com/watch?v=wp27QzrSj1s"
-        }
-      ],
-      "webcast_live": false
-    },
     {
       "id": "b0d27def-0a88-44c3-a947-1fd5b8503e2c",
       "name": "Falcon 9 Block 5 | USSF-380",
@@ -176,13 +121,13 @@
     {
       "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
       "name": "Falcon 9 Block 5 | NROL-132",
-      "net": "2026-12-02T20:30:00Z",
-      "window_start": "2026-12-02T20:30:00Z",
-      "window_end": "2026-12-03T00:30:00Z",
+      "net": "2026-12-03T20:16:00Z",
+      "window_start": "2026-12-03T20:16:00Z",
+      "window_end": "2026-12-03T23:16:00Z",
       "status": {
-        "abbrev": "TBC",
-        "name": "To Be Confirmed",
-        "description": "Awaiting official confirmation - current date is known with some certainty."
+        "abbrev": "Go",
+        "name": "Go for Launch",
+        "description": "Current T-0 confirmed by official or reliable sources."
       },
       "probability": null,
       "provider": "SpaceX",
@@ -204,7 +149,12 @@
         }
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_20241024165956.jpg",
-      "webcasts": [],
+      "webcasts": [
+        {
+          "title": "NROL-132 Mission",
+          "url": "https://x.com/i/broadcasts/2kEmZgyAnXEyJk"
+        }
+      ],
       "webcast_live": false
     },
     {
@@ -244,6 +194,40 @@
           "url": "https://x.com/i/broadcasts/2VNlrbYvYNmMgM"
         }
       ],
+      "webcast_live": false
+    },
+    {
+      "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
+      "name": "Falcon 9 Block 5 | OneWeb 21",
+      "net": "2026-12-06T15:44:00Z",
+      "window_start": "2026-12-06T15:44:00Z",
+      "window_end": "2026-12-06T16:48:00Z",
+      "status": {
+        "abbrev": "TBC",
+        "name": "To Be Confirmed",
+        "description": "Awaiting official confirmation - current date is known with some certainty."
+      },
+      "probability": null,
+      "provider": "SpaceX",
+      "rocket": "Falcon 9 Block 5",
+      "mission": {
+        "name": "OneWeb 21",
+        "description": "A batch of 32 satellites for the OneWeb satellite constellation, which is intended to provide global Internet broadband service for individual consumers. The constellation is planned to have around 648 microsatellites (of which 60 are spares), around 150 kg each, operating in Ku-band from low Earth orbit.",
+        "type": "Communications",
+        "orbit": "Polar Orbit"
+      },
+      "pad": {
+        "name": "Space Launch Complex 4E",
+        "map_url": "https://www.google.com/maps?q=34.632,-120.611",
+        "latitude": 34.632,
+        "longitude": -120.611,
+        "location": {
+          "name": "Vandenberg SFB, CA, USA",
+          "country_code": "US"
+        }
+      },
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20241020164113.jpeg",
+      "webcasts": [],
       "webcast_live": false
     },
     {
@@ -413,108 +397,6 @@
         }
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_20241024165956.jpg",
-      "webcasts": [],
-      "webcast_live": false
-    },
-    {
-      "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
-      "name": "Falcon 9 Block 5 | OneWeb 21",
-      "net": "2026-12-31T00:00:00Z",
-      "window_start": "2026-12-31T00:00:00Z",
-      "window_end": "2026-12-31T00:00:00Z",
-      "status": {
-        "abbrev": "TBD",
-        "name": "To Be Determined",
-        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
-      },
-      "probability": null,
-      "provider": "SpaceX",
-      "rocket": "Falcon 9 Block 5",
-      "mission": {
-        "name": "OneWeb 21",
-        "description": "A batch of 32 satellites for the OneWeb satellite constellation, which is intended to provide global Internet broadband service for individual consumers. The constellation is planned to have around 648 microsatellites (of which 60 are spares), around 150 kg each, operating in Ku-band from low Earth orbit.",
-        "type": "Communications",
-        "orbit": "Polar Orbit"
-      },
-      "pad": {
-        "name": "Space Launch Complex 4E",
-        "map_url": "https://www.google.com/maps?q=34.632,-120.611",
-        "latitude": 34.632,
-        "longitude": -120.611,
-        "location": {
-          "name": "Vandenberg SFB, CA, USA",
-          "country_code": "US"
-        }
-      },
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20241020164113.jpeg",
-      "webcasts": [],
-      "webcast_live": false
-    },
-    {
-      "id": "71df1dd0-d658-4762-b0bc-0fca6886aea7",
-      "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer D",
-      "net": "2026-12-31T00:00:00Z",
-      "window_start": "2026-12-31T00:00:00Z",
-      "window_end": "2026-12-31T00:00:00Z",
-      "status": {
-        "abbrev": "TBD",
-        "name": "To Be Determined",
-        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
-      },
-      "probability": null,
-      "provider": "SpaceX",
-      "rocket": "Falcon 9 Block 5",
-      "mission": {
-        "name": "SDA Tranche 2 Transport Layer D",
-        "description": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer.",
-        "type": "Government/Top Secret",
-        "orbit": "Polar Orbit"
-      },
-      "pad": {
-        "name": "Unknown Pad",
-        "map_url": "https://www.google.com/maps?q=28.458,-80.528",
-        "latitude": 28.458,
-        "longitude": -80.528,
-        "location": {
-          "name": "Cape Canaveral SFS, FL, USA",
-          "country_code": "US"
-        }
-      },
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "webcasts": [],
-      "webcast_live": false
-    },
-    {
-      "id": "71ed4649-8d71-42e8-8548-d42ffa2c5a6e",
-      "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer E",
-      "net": "2026-12-31T00:00:00Z",
-      "window_start": "2026-12-31T00:00:00Z",
-      "window_end": "2026-12-31T00:00:00Z",
-      "status": {
-        "abbrev": "TBD",
-        "name": "To Be Determined",
-        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
-      },
-      "probability": null,
-      "provider": "SpaceX",
-      "rocket": "Falcon 9 Block 5",
-      "mission": {
-        "name": "SDA Tranche 2 Transport Layer E",
-        "description": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer.",
-        "type": "Government/Top Secret",
-        "orbit": "Polar Orbit"
-      },
-      "pad": {
-        "name": "Space Launch Complex 4E",
-        "map_url": "https://www.google.com/maps?q=34.632,-120.611",
-        "latitude": 34.632,
-        "longitude": -120.611,
-        "location": {
-          "name": "Vandenberg SFB, CA, USA",
-          "country_code": "US"
-        }
-      },
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
       "webcasts": [],
       "webcast_live": false
     },
@@ -834,40 +716,6 @@
       "webcast_live": false
     },
     {
-      "id": "60f4ba6c-4201-4727-94aa-0015a5a0023f",
-      "name": "Spectrum | 1 x Pelican satellite",
-      "net": "2026-12-31T00:00:00Z",
-      "window_start": "2026-12-31T00:00:00Z",
-      "window_end": "2026-12-31T00:00:00Z",
-      "status": {
-        "abbrev": "TBD",
-        "name": "To Be Determined",
-        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
-      },
-      "probability": null,
-      "provider": "Isar Aerospace",
-      "rocket": "Spectrum",
-      "mission": {
-        "name": "1 x Pelican satellite",
-        "description": "Payload consists of a single Pelican high-resolution imaging satellite for Planet Labs Germany.",
-        "type": "Earth Science",
-        "orbit": "Sun-Synchronous Orbit"
-      },
-      "pad": {
-        "name": "Orbital Launch Pad",
-        "map_url": "https://www.google.com/maps?q=69.1084,15.5895",
-        "latitude": 69.1084,
-        "longitude": 15.5895,
-        "location": {
-          "name": "Andøya Spaceport",
-          "country_code": "NO"
-        }
-      },
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/spectrum_on_the_image_20250321072643.jpeg",
-      "webcasts": [],
-      "webcast_live": false
-    },
-    {
       "id": "dff42a2e-f047-48d7-b260-3888d3a4fe33",
       "name": "Spectrum | AT-Astra and Others (Spectrum Flight 3)",
       "net": "2026-12-31T00:00:00Z",
@@ -886,40 +734,6 @@
         "description": "Third test flight of the Isar Spectrum launch vehicle. This launch will carry various satellites including R-Space’s AT-Astra/IOD-01, which will perform in-orbit demonstrations for ENPULSION, SUNBOOSTER GmbH, and Synopsis Planet.",
         "type": "Technology",
         "orbit": "Sun-Synchronous Orbit"
-      },
-      "pad": {
-        "name": "Orbital Launch Pad",
-        "map_url": "https://www.google.com/maps?q=69.1084,15.5895",
-        "latitude": 69.1084,
-        "longitude": 15.5895,
-        "location": {
-          "name": "Andøya Spaceport",
-          "country_code": "NO"
-        }
-      },
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/spectrum_on_the_image_20250321072643.jpeg",
-      "webcasts": [],
-      "webcast_live": false
-    },
-    {
-      "id": "b48e32c5-3776-4684-a956-5ea4df032e90",
-      "name": "Spectrum | ΣYNDEO-3",
-      "net": "2026-12-31T00:00:00Z",
-      "window_start": "2026-12-31T00:00:00Z",
-      "window_end": "2026-12-31T00:00:00Z",
-      "status": {
-        "abbrev": "TBD",
-        "name": "To Be Determined",
-        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
-      },
-      "probability": null,
-      "provider": "Isar Aerospace",
-      "rocket": "Spectrum",
-      "mission": {
-        "name": "ΣYNDEO-3",
-        "description": "ΣYNDEO-3 is a satellite built by Redwire Corporation for the European Union/European Space Agency (ESA)’s In-Orbit Demonstration and In-Orbit Validation Programme (IOD/IOV), which will carry 10 different technological demonstration payload from institutions of Spain, France, Germany, Italy, Luxembourg and the European Commission. The satellite is built on Redwire's Hammerhead spacecraft platform.",
-        "type": "Technology",
-        "orbit": "Low Earth Orbit"
       },
       "pad": {
         "name": "Orbital Launch Pad",
@@ -1038,108 +852,6 @@
       "webcast_live": false
     },
     {
-      "id": "0a07a23e-606a-4589-bf3e-c3e41bd4de51",
-      "name": "Falcon 9 Block 5 | SDA Tranche 2 Tracking Layer A",
-      "net": "2026-12-31T00:00:00Z",
-      "window_start": "2026-12-31T00:00:00Z",
-      "window_end": "2026-12-31T00:00:00Z",
-      "status": {
-        "abbrev": "TBD",
-        "name": "To Be Determined",
-        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
-      },
-      "probability": null,
-      "provider": "SpaceX",
-      "rocket": "Falcon 9 Block 5",
-      "mission": {
-        "name": "SDA Tranche 2 Tracking Layer A",
-        "description": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Tracking Layer.",
-        "type": "Government/Top Secret",
-        "orbit": "Polar Orbit"
-      },
-      "pad": {
-        "name": "Unknown Pad",
-        "map_url": "https://www.google.com/maps?q=28.458,-80.528",
-        "latitude": 28.458,
-        "longitude": -80.528,
-        "location": {
-          "name": "Cape Canaveral SFS, FL, USA",
-          "country_code": "US"
-        }
-      },
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "webcasts": [],
-      "webcast_live": false
-    },
-    {
-      "id": "cb1762f0-90f4-4902-a5f6-655a7ade25bf",
-      "name": "Falcon 9 Block 5 | SDA Tranche 2 Tracking Layer B",
-      "net": "2026-12-31T00:00:00Z",
-      "window_start": "2026-12-31T00:00:00Z",
-      "window_end": "2026-12-31T00:00:00Z",
-      "status": {
-        "abbrev": "TBD",
-        "name": "To Be Determined",
-        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
-      },
-      "probability": null,
-      "provider": "SpaceX",
-      "rocket": "Falcon 9 Block 5",
-      "mission": {
-        "name": "SDA Tranche 2 Tracking Layer B",
-        "description": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Tracking Layer.",
-        "type": "Government/Top Secret",
-        "orbit": "Polar Orbit"
-      },
-      "pad": {
-        "name": "Unknown Pad",
-        "map_url": "https://www.google.com/maps?q=28.458,-80.528",
-        "latitude": 28.458,
-        "longitude": -80.528,
-        "location": {
-          "name": "Cape Canaveral SFS, FL, USA",
-          "country_code": "US"
-        }
-      },
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "webcasts": [],
-      "webcast_live": false
-    },
-    {
-      "id": "c703fab3-2ce4-4cf1-861d-754da3f3ad42",
-      "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer A",
-      "net": "2026-12-31T00:00:00Z",
-      "window_start": "2026-12-31T00:00:00Z",
-      "window_end": "2026-12-31T00:00:00Z",
-      "status": {
-        "abbrev": "TBD",
-        "name": "To Be Determined",
-        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
-      },
-      "probability": null,
-      "provider": "SpaceX",
-      "rocket": "Falcon 9 Block 5",
-      "mission": {
-        "name": "SDA Tranche 2 Transport Layer A",
-        "description": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer.",
-        "type": "Government/Top Secret",
-        "orbit": "Polar Orbit"
-      },
-      "pad": {
-        "name": "Space Launch Complex 4E",
-        "map_url": "https://www.google.com/maps?q=34.632,-120.611",
-        "latitude": 34.632,
-        "longitude": -120.611,
-        "location": {
-          "name": "Vandenberg SFB, CA, USA",
-          "country_code": "US"
-        }
-      },
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "webcasts": [],
-      "webcast_live": false
-    },
-    {
       "id": "4c78e865-8f03-4f47-a081-b507da270d19",
       "name": "Falcon 9 Block 5 | USSF-31",
       "net": "2026-12-31T00:00:00Z",
@@ -1170,74 +882,6 @@
         }
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "webcasts": [],
-      "webcast_live": false
-    },
-    {
-      "id": "fc1bd321-e502-4d0f-81f4-1926dece81c6",
-      "name": "Falcon 9 Block 5 | VICTUS SURGO",
-      "net": "2026-12-31T00:00:00Z",
-      "window_start": "2026-12-31T00:00:00Z",
-      "window_end": "2026-12-31T00:00:00Z",
-      "status": {
-        "abbrev": "TBD",
-        "name": "To Be Determined",
-        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
-      },
-      "probability": null,
-      "provider": "SpaceX",
-      "rocket": "Falcon 9 Block 5",
-      "mission": {
-        "name": "VICTUS SURGO",
-        "description": "A new Tactically Responsive Space (TacRS) mission by the United States Space Force Space Systems Command to deliver responsive space delivery. The mission consists of an Impulse Space Mira orbital transfer vehicle that will operate in Geosynchronous Transfer Orbit (GTO), which would be transferred from Low Earth Orbit (LEO) on an Impulse Space Helios kick stage. A Helios rideshare payload will also be delivered to GEO.",
-        "type": "Government/Top Secret",
-        "orbit": "Low Earth Orbit"
-      },
-      "pad": {
-        "name": "Unknown Pad",
-        "map_url": "https://www.google.com/maps?q=28.458,-80.528",
-        "latitude": 28.458,
-        "longitude": -80.528,
-        "location": {
-          "name": "Cape Canaveral SFS, FL, USA",
-          "country_code": "US"
-        }
-      },
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "webcasts": [],
-      "webcast_live": false
-    },
-    {
-      "id": "c1bd775a-2fff-45bb-9726-765b69817c19",
-      "name": "Falcon Heavy | USSF-75",
-      "net": "2026-12-31T00:00:00Z",
-      "window_start": "2026-12-31T00:00:00Z",
-      "window_end": "2026-12-31T00:00:00Z",
-      "status": {
-        "abbrev": "TBD",
-        "name": "To Be Determined",
-        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
-      },
-      "probability": null,
-      "provider": "SpaceX",
-      "rocket": "Falcon Heavy",
-      "mission": {
-        "name": "USSF-75",
-        "description": "Classified payload for the United States Space Force",
-        "type": "Government/Top Secret",
-        "orbit": "Geostationary Orbit"
-      },
-      "pad": {
-        "name": "Launch Complex 39A",
-        "map_url": "https://www.google.com/maps?q=28.60822681,-80.60428186",
-        "latitude": 28.60822681,
-        "longitude": -80.60428186,
-        "location": {
-          "name": "Kennedy Space Center, FL, USA",
-          "country_code": "US"
-        }
-      },
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_heavy_image_20220129192819.jpeg",
       "webcasts": [],
       "webcast_live": false
     },
@@ -1544,40 +1188,6 @@
         }
       },
       "image": null,
-      "webcasts": [],
-      "webcast_live": false
-    },
-    {
-      "id": "b565ab64-1642-4cef-a13f-f3dad53518e7",
-      "name": "Spectrum | Cassini",
-      "net": "2026-12-31T00:00:00Z",
-      "window_start": "2026-12-31T00:00:00Z",
-      "window_end": "2026-12-31T00:00:00Z",
-      "status": {
-        "abbrev": "TBD",
-        "name": "To Be Determined",
-        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
-      },
-      "probability": null,
-      "provider": "Isar Aerospace",
-      "rocket": "Spectrum",
-      "mission": {
-        "name": "Cassini",
-        "description": "Three small satellites hosting payloads for companies across Europe as part of the ESA-European Union IOD (In-Orbit Demonstration) and IOV (In-Orbit Verification) programs.",
-        "type": "Technology",
-        "orbit": "Low Earth Orbit"
-      },
-      "pad": {
-        "name": "Orbital Launch Pad",
-        "map_url": "https://www.google.com/maps?q=69.1084,15.5895",
-        "latitude": 69.1084,
-        "longitude": 15.5895,
-        "location": {
-          "name": "Andøya Spaceport",
-          "country_code": "NO"
-        }
-      },
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/spectrum_on_the_image_20250321072643.jpeg",
       "webcasts": [],
       "webcast_live": false
     },
@@ -2058,6 +1668,40 @@
       "webcast_live": false
     },
     {
+      "id": "cb0c27fd-496c-4f74-aa04-9c0e5af33e3c",
+      "name": "Epsilon S | Demo Flight",
+      "net": "2027-02-01T03:30:00Z",
+      "window_start": "2027-02-01T03:30:00Z",
+      "window_end": "2027-02-01T08:00:00Z",
+      "status": {
+        "abbrev": "Go",
+        "name": "Go for Launch",
+        "description": "Current T-0 confirmed by official or reliable sources."
+      },
+      "probability": null,
+      "provider": "Japan Aerospace Exploration Agency",
+      "rocket": "Epsilon S",
+      "mission": {
+        "name": "Demo Flight",
+        "description": "Demonstration flight of the Epsilon S launch vehicle. It will carry the Satellite Laser Ranging (SLR) payload, an orbit verification payload consisting of a passive satellite with laser reflecting mirrors for precise tracking of the orbit of the SLR.",
+        "type": "Test Flight",
+        "orbit": "Sun-Synchronous Orbit"
+      },
+      "pad": {
+        "name": "Mu Center",
+        "map_url": "https://www.google.com/maps?q=31.2509794,131.0821319",
+        "latitude": 31.2509794,
+        "longitude": 131.0821319,
+        "location": {
+          "name": "Uchinoura Space Center, Japan",
+          "country_code": "JP"
+        }
+      },
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/epsilon_image_20190207032600.jpeg",
+      "webcasts": [],
+      "webcast_live": false
+    },
+    {
       "id": "d1a3807e-f304-467c-a095-e08b86924347",
       "name": "Firefly Alpha Block 2 | QuickSounder",
       "net": "2027-02-15T00:00:00Z",
@@ -2088,6 +1732,346 @@
         }
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/firefly_alpha_l_image_20240605174156.jpeg",
+      "webcasts": [],
+      "webcast_live": false
+    },
+    {
+      "id": "0b85fcca-5252-48d7-9ccb-c10b1da9d183",
+      "name": "Ariane 62 | Galileo L15 (FOC FM28 & FM31)",
+      "net": "2027-02-28T00:00:00Z",
+      "window_start": "2027-02-28T00:00:00Z",
+      "window_end": "2027-02-28T00:00:00Z",
+      "status": {
+        "abbrev": "TBD",
+        "name": "To Be Determined",
+        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
+      },
+      "probability": null,
+      "provider": "Arianespace",
+      "rocket": "Ariane 62",
+      "mission": {
+        "name": "Galileo L15 (FOC FM28 & FM31)",
+        "description": "Payload consists of two satellites for Europe's Galileo navigation system.",
+        "type": "Navigation",
+        "orbit": "Medium Earth Orbit"
+      },
+      "pad": {
+        "name": "Ariane Launch Area 4",
+        "map_url": "https://www.google.com/maps?q=5.256319,-52.786838",
+        "latitude": 5.256319,
+        "longitude": -52.786838,
+        "location": {
+          "name": "Guiana Space Centre, French Guiana",
+          "country_code": "GF"
+        }
+      },
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_20240711132056.jpeg",
+      "webcasts": [],
+      "webcast_live": false
+    },
+    {
+      "id": "3624047e-9891-420b-820f-7db4a7570383",
+      "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer G",
+      "net": "2027-02-28T00:00:00Z",
+      "window_start": "2027-02-28T00:00:00Z",
+      "window_end": "2027-02-28T00:00:00Z",
+      "status": {
+        "abbrev": "TBD",
+        "name": "To Be Determined",
+        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
+      },
+      "probability": null,
+      "provider": "SpaceX",
+      "rocket": "Falcon 9 Block 5",
+      "mission": {
+        "name": "SDA Tranche 2 Transport Layer G",
+        "description": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer.",
+        "type": "Government/Top Secret",
+        "orbit": "Polar Orbit"
+      },
+      "pad": {
+        "name": "Space Launch Complex 4E",
+        "map_url": "https://www.google.com/maps?q=34.632,-120.611",
+        "latitude": 34.632,
+        "longitude": -120.611,
+        "location": {
+          "name": "Vandenberg SFB, CA, USA",
+          "country_code": "US"
+        }
+      },
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
+      "webcasts": [],
+      "webcast_live": false
+    },
+    {
+      "id": "8d066e3a-ed12-4997-a5f4-3bc13cf5c8a2",
+      "name": "Falcon 9 Block 5 | SICRAL 3A",
+      "net": "2027-02-28T00:00:00Z",
+      "window_start": "2027-02-28T00:00:00Z",
+      "window_end": "2027-02-28T00:00:00Z",
+      "status": {
+        "abbrev": "TBD",
+        "name": "To Be Determined",
+        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
+      },
+      "probability": null,
+      "provider": "SpaceX",
+      "rocket": "Falcon 9 Block 5",
+      "mission": {
+        "name": "SICRAL 3A",
+        "description": "SICRAL 3A and 3B are next generation communication satellites for the Italian Ministry of Defence, providing UHF and SHF communications services in replacement of SICRAL 2 and adding Ka-band capacities. One of the satellites will provide UHF and SHF band communications, while the other carries a Ka-band payload. These 2 geostationary satellites will provide confidential strategic and tactical communications, to support defense missions both in Italy and abroad, as well as supporting security, public rescue and civil protection services. The new SICRAL 3 system is designed to meet Italian defense communications and interoperability requirements.",
+        "type": "Communications",
+        "orbit": "Geostationary Transfer Orbit"
+      },
+      "pad": {
+        "name": "Unknown Pad",
+        "map_url": "https://www.google.com/maps?q=28.458,-80.528",
+        "latitude": 28.458,
+        "longitude": -80.528,
+        "location": {
+          "name": "Cape Canaveral SFS, FL, USA",
+          "country_code": "US"
+        }
+      },
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
+      "webcasts": [],
+      "webcast_live": false
+    },
+    {
+      "id": "22023c17-c196-4b56-bfd4-7fc5e9db84c0",
+      "name": "Falcon 9 Block 5 | Transporter 19 (Dedicated SSO Rideshare)",
+      "net": "2027-02-28T00:00:00Z",
+      "window_start": "2027-02-28T00:00:00Z",
+      "window_end": "2027-02-28T00:00:00Z",
+      "status": {
+        "abbrev": "TBD",
+        "name": "To Be Determined",
+        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
+      },
+      "probability": null,
+      "provider": "SpaceX",
+      "rocket": "Falcon 9 Block 5",
+      "mission": {
+        "name": "Transporter 19 (Dedicated SSO Rideshare)",
+        "description": "Dedicated rideshare flight to a sun-synchronous orbit with dozens of small microsatellites and nanosatellites for commercial and government customers.",
+        "type": "Dedicated Rideshare",
+        "orbit": "Sun-Synchronous Orbit"
+      },
+      "pad": {
+        "name": "Space Launch Complex 4E",
+        "map_url": "https://www.google.com/maps?q=34.632,-120.611",
+        "latitude": 34.632,
+        "longitude": -120.611,
+        "location": {
+          "name": "Vandenberg SFB, CA, USA",
+          "country_code": "US"
+        }
+      },
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
+      "webcasts": [],
+      "webcast_live": false
+    },
+    {
+      "id": "526b4a0f-f0c9-4a20-9066-e9fc8c79307b",
+      "name": "Ariane 62 Block 2 | PLATO",
+      "net": "2027-03-31T00:00:00Z",
+      "window_start": "2027-03-31T00:00:00Z",
+      "window_end": "2027-03-31T00:00:00Z",
+      "status": {
+        "abbrev": "TBD",
+        "name": "To Be Determined",
+        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
+      },
+      "probability": null,
+      "provider": "Arianespace",
+      "rocket": "Ariane 62 Block 2",
+      "mission": {
+        "name": "PLATO",
+        "description": "Plato, for PLAnetary Transits and Oscillations of stars, is a European Space Agency (ESA) mission with 26 cameras to study terrestrial exoplanets in orbits up to the habitable zone of Sun-like stars. Its goal is to measure the sizes of exoplanets and discover exomoons and rings around them, as well as characterise planets' host stars by studying tiny light variations in the starlight it receives.",
+        "type": "Astrophysics",
+        "orbit": "Sun-Earth L2"
+      },
+      "pad": {
+        "name": "Ariane Launch Area 4",
+        "map_url": "https://www.google.com/maps?q=5.256319,-52.786838",
+        "latitude": 5.256319,
+        "longitude": -52.786838,
+        "location": {
+          "name": "Guiana Space Centre, French Guiana",
+          "country_code": "GF"
+        }
+      },
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_20240711132056.jpeg",
+      "webcasts": [],
+      "webcast_live": false
+    },
+    {
+      "id": "a5556e79-a01f-48c6-b822-69bbadb4460d",
+      "name": "Falcon 9 Block 5 | Crew-14",
+      "net": "2027-03-31T00:00:00Z",
+      "window_start": "2027-03-31T00:00:00Z",
+      "window_end": "2027-03-31T00:00:00Z",
+      "status": {
+        "abbrev": "TBD",
+        "name": "To Be Determined",
+        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
+      },
+      "probability": null,
+      "provider": "SpaceX",
+      "rocket": "Falcon 9 Block 5",
+      "mission": {
+        "name": "Crew-14",
+        "description": "SpaceX Crew-14 is the fourteenth crewed operational flight of a Crew Dragon spacecraft to the International Space Station as part of NASA's Commercial Crew Program.",
+        "type": "Human Exploration",
+        "orbit": "Low Earth Orbit"
+      },
+      "pad": {
+        "name": "Space Launch Complex 40",
+        "map_url": "https://www.google.com/maps?q=28.56194122,-80.57735736",
+        "latitude": 28.56194122,
+        "longitude": -80.57735736,
+        "location": {
+          "name": "Cape Canaveral SFS, FL, USA",
+          "country_code": "US"
+        }
+      },
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20220301072106.jpeg",
+      "webcasts": [],
+      "webcast_live": false
+    },
+    {
+      "id": "cedcc397-f2c2-439f-9bed-b983669fc205",
+      "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer H",
+      "net": "2027-03-31T00:00:00Z",
+      "window_start": "2027-03-31T00:00:00Z",
+      "window_end": "2027-03-31T00:00:00Z",
+      "status": {
+        "abbrev": "TBD",
+        "name": "To Be Determined",
+        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
+      },
+      "probability": null,
+      "provider": "SpaceX",
+      "rocket": "Falcon 9 Block 5",
+      "mission": {
+        "name": "SDA Tranche 2 Transport Layer H",
+        "description": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer.",
+        "type": "Government/Top Secret",
+        "orbit": "Polar Orbit"
+      },
+      "pad": {
+        "name": "Space Launch Complex 4E",
+        "map_url": "https://www.google.com/maps?q=34.632,-120.611",
+        "latitude": 34.632,
+        "longitude": -120.611,
+        "location": {
+          "name": "Vandenberg SFB, CA, USA",
+          "country_code": "US"
+        }
+      },
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
+      "webcasts": [],
+      "webcast_live": false
+    },
+    {
+      "id": "0c69c87a-a253-4cdd-b83f-f434ff0f666b",
+      "name": "Soyuz 2.1a | Soyuz MS-30",
+      "net": "2027-03-31T00:00:00Z",
+      "window_start": "2027-03-31T00:00:00Z",
+      "window_end": "2027-03-31T00:00:00Z",
+      "status": {
+        "abbrev": "TBD",
+        "name": "To Be Determined",
+        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
+      },
+      "probability": null,
+      "provider": "Russian Federal Space Agency (ROSCOSMOS)",
+      "rocket": "Soyuz 2.1a",
+      "mission": {
+        "name": "Soyuz MS-30",
+        "description": "Soyuz MS-30 will carry two cosmonauts and one astronaut to the International Space Station aboard the Soyuz spacecraft from the Baikonur Cosmodrome in Kazakhstan. The crew consists of Roscosmos cosmonauts Dmitri Petelin and Konstantin Borisov, as well as NASA astronaut Deniz Burnham.",
+        "type": "Human Exploration",
+        "orbit": "Low Earth Orbit"
+      },
+      "pad": {
+        "name": "31/6",
+        "map_url": "https://www.google.com/maps?q=45.996034,63.564003",
+        "latitude": 45.996034,
+        "longitude": 63.564003,
+        "location": {
+          "name": "Baikonur Cosmodrome, Republic of Kazakhstan",
+          "country_code": "KZ"
+        }
+      },
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz_2.1a_image_20230805184309.jpg",
+      "webcasts": [],
+      "webcast_live": false
+    },
+    {
+      "id": "c73425e7-d668-4b80-b123-39cff09b31d7",
+      "name": "Ariane 62 | Galileo L16 (FOC FM29 & FM30)",
+      "net": "2027-03-31T00:00:00Z",
+      "window_start": "2027-03-31T00:00:00Z",
+      "window_end": "2027-03-31T00:00:00Z",
+      "status": {
+        "abbrev": "TBD",
+        "name": "To Be Determined",
+        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
+      },
+      "probability": null,
+      "provider": "Arianespace",
+      "rocket": "Ariane 62",
+      "mission": {
+        "name": "Galileo L16 (FOC FM29 & FM30)",
+        "description": "Payload consists of two satellites for Europe's Galileo navigation system.",
+        "type": "Navigation",
+        "orbit": "Medium Earth Orbit"
+      },
+      "pad": {
+        "name": "Ariane Launch Area 4",
+        "map_url": "https://www.google.com/maps?q=5.256319,-52.786838",
+        "latitude": 5.256319,
+        "longitude": -52.786838,
+        "location": {
+          "name": "Guiana Space Centre, French Guiana",
+          "country_code": "GF"
+        }
+      },
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_20240711132056.jpeg",
+      "webcasts": [],
+      "webcast_live": false
+    },
+    {
+      "id": "eda0f3bb-3a5e-438f-bdba-9dab2a86c281",
+      "name": "Electron | TSIS-2",
+      "net": "2027-03-31T00:00:00Z",
+      "window_start": "2027-03-31T00:00:00Z",
+      "window_end": "2027-03-31T00:00:00Z",
+      "status": {
+        "abbrev": "TBD",
+        "name": "To Be Determined",
+        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
+      },
+      "probability": null,
+      "provider": "Rocket Lab",
+      "rocket": "Electron",
+      "mission": {
+        "name": "TSIS-2",
+        "description": "The Total and Spectral Solar Irradiance Sensor 2 (TSIS-2) is a satellite designed by NASA to measure the Sun's energy input to Earth. TSIS-2 comprises two instruments, the Total Irradiance Monitor (TIM), and the spectral Irradiance Monitor (SIM). TIM measures total brightness and SIM measures spectral irradiance over a wavelength range that includes 96% of the energy in the solar spectrum. Both instruments are similar to those used for the TSIS-1 mission onboard the International Space Station.",
+        "type": "Astrophysics",
+        "orbit": "Sun-Synchronous Orbit"
+      },
+      "pad": {
+        "name": "Unknown Pad",
+        "map_url": null,
+        "latitude": -39.260881,
+        "longitude": 177.865826,
+        "location": {
+          "name": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+          "country_code": "NZ"
+        }
+      },
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
       "webcasts": [],
       "webcast_live": false
     }
