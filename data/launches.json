@@ -1,65 +1,14 @@
 {
-  "generated": "2026-12-05T07:56:17Z",
+  "generated": "2026-12-05T20:36:16Z",
   "sample": false,
   "count": 60,
   "results": [
     {
-      "id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
-      "name": "Falcon 9 Block 5 | CHORUS",
-      "net": "2026-12-04T12:55:00Z",
-      "window_start": "2026-12-04T12:55:00Z",
-      "window_end": "2026-12-04T13:24:00Z",
-      "status": {
-        "abbrev": "Success",
-        "name": "Launch Successful",
-        "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s)."
-      },
-      "probability": 85,
-      "provider": "SpaceX",
-      "rocket": "Falcon 9 Block 5",
-      "mission": {
-        "name": "CHORUS",
-        "description": "CHORUS is MDA's next generation Earth observation constellation, consisting of 2 radar satellites (C-band SAR and X-band SAR), in a 53.5 degree 600 km altitude LEO, with the X-band trailing the C-band by 60 minutes. A collaborative multi-sensor constellation, CHORUS will bring together diverse and unique imagery and data sources and provide a new level of near real-time insight and innovative Earth observation services. Operating in a unique mid-inclination orbit, CHORUS will be able to image day or night, regardless of weather conditions, with daily access of up to 95% of the coverage area. From an industry-leading 700km-wide imaging swath down to sub-metre high resolution, CHORUS will provide the most extensive and unrivaled Earth observation radar imaging capacity available on the market in a single mission.\r\n\r\nAlso on board this mission are 2 satellites from ICEYE and PECCY.",
-        "type": "Earth Science",
-        "orbit": "Low Earth Orbit"
-      },
-      "pad": {
-        "name": "Space Launch Complex 40",
-        "map_url": "https://www.google.com/maps?q=28.56194122,-80.57735736",
-        "latitude": 28.56194122,
-        "longitude": -80.57735736,
-        "location": {
-          "name": "Cape Canaveral SFS, FL, USA",
-          "country_code": "US"
-        }
-      },
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "webcasts": [
-        {
-          "title": "SpaceX CHORUS",
-          "url": "https://www.youtube.com/watch?v=jH1r8hpNY78"
-        },
-        {
-          "title": "Watch Live: SpaceX Falcon 9 rocket launches radar-imaging satellite for MDA Space",
-          "url": "https://www.youtube.com/watch?v=Mn8S3YsgJXU"
-        },
-        {
-          "title": "SpaceX Launches Falcon 9 with CHORUS & Others",
-          "url": "https://www.youtube.com/watch?v=95gIKH_Bk4A"
-        },
-        {
-          "title": "MDA Space – MDA CHORUS Mission",
-          "url": "https://x.com/i/broadcasts/2VNlrbYvYNmMgM"
-        }
-      ],
-      "webcast_live": false
-    },
-    {
       "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
       "name": "Falcon 9 Block 5 | NROL-132",
-      "net": "2026-12-05T19:48:00Z",
+      "net": "2026-12-05T21:00:00Z",
       "window_start": "2026-12-05T19:48:00Z",
-      "window_end": "2026-12-05T22:48:00Z",
+      "window_end": "2026-12-05T23:48:00Z",
       "status": {
         "abbrev": "Go",
         "name": "Go for Launch",
@@ -89,6 +38,10 @@
         {
           "title": "GO! - SpaceX - Falcon 9 - NROL-132 - SLC-4E - Vandenberg Space Force Base, CA - Space Affairs Live",
           "url": "https://www.youtube.com/watch?v=ojZZHkUU55g"
+        },
+        {
+          "title": "Live: SpaceX Falcon 9 rocket launches satellites for U.S. spy satellite agency from Vandenberg",
+          "url": "https://www.youtube.com/watch?v=616dSPCHYio"
         },
         {
           "title": "NROL-132 Mission",
@@ -2085,6 +2038,40 @@
         }
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
+      "webcasts": [],
+      "webcast_live": false
+    },
+    {
+      "id": "304b8810-9c89-47ee-a21a-05559fcf14af",
+      "name": "Eris-1 | Flight Two",
+      "net": "2027-03-31T00:00:00Z",
+      "window_start": "2027-03-31T00:00:00Z",
+      "window_end": "2027-03-31T00:00:00Z",
+      "status": {
+        "abbrev": "TBD",
+        "name": "To Be Determined",
+        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
+      },
+      "probability": null,
+      "provider": "Gilmour Space Technologies",
+      "rocket": "Eris Block 1",
+      "mission": {
+        "name": "Flight Two",
+        "description": "Second test flight of Gilmour Space's orbital launch vehicle Eris.",
+        "type": "Test Flight",
+        "orbit": "Low Earth Orbit"
+      },
+      "pad": {
+        "name": "Eris Pad",
+        "map_url": null,
+        "latitude": -19.958151,
+        "longitude": 148.1129553,
+        "location": {
+          "name": "Bowen Orbital Spaceport",
+          "country_code": "AU"
+        }
+      },
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/eris_on_the_lau_image_20250227073032.jpg",
       "webcasts": [],
       "webcast_live": false
     }
