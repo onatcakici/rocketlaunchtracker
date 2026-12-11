@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-10T22:56:26Z",
+  "generated": "2026-12-11T15:15:56Z",
   "sample": false,
   "count": 60,
   "results": [
     {
-      "id": "269aaac7-1875-4fd8-88df-dadfdea16c50",
-      "name": "Long March 4B | Yaogan 56-22 to 27",
-      "net": "2026-12-09T23:27:00Z",
-      "window_start": "2026-12-09T23:19:00Z",
-      "window_end": "2026-12-09T23:41:00Z",
+      "id": "4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
+      "name": "Long March 4B | Gaofen 7-02",
+      "net": "2026-12-11T03:11:00Z",
+      "window_start": "2026-12-11T03:03:00Z",
+      "window_end": "2026-12-11T03:31:00Z",
       "status": {
         "abbrev": "Success",
         "name": "Launch Successful",
@@ -18,44 +18,10 @@
       "provider": "China Aerospace Science and Technology Corporation",
       "rocket": "Long March 4B",
       "mission": {
-        "name": "Yaogan 56-22 to 27",
-        "description": "6 Chinese military “remote sensing” satellite of unknown purposes.",
-        "type": "Government/Top Secret",
-        "orbit": "Low Earth Orbit"
-      },
-      "pad": {
-        "name": "Launch Area 94 (SLS-2 / 603)",
-        "map_url": "https://www.google.com/maps?q=40.960482,100.298059",
-        "latitude": 40.960482,
-        "longitude": 100.298059,
-        "location": {
-          "name": "Jiuquan Satellite Launch Center, People's Republic of China",
-          "country_code": "CN"
-        }
-      },
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_20251209044050.jpeg",
-      "webcasts": [],
-      "webcast_live": false
-    },
-    {
-      "id": "4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
-      "name": "Long March 4B | Unknown Payload",
-      "net": "2026-12-11T03:10:00Z",
-      "window_start": "2026-12-11T03:03:00Z",
-      "window_end": "2026-12-11T03:31:00Z",
-      "status": {
-        "abbrev": "Go",
-        "name": "Go for Launch",
-        "description": "Current T-0 confirmed by official or reliable sources."
-      },
-      "probability": null,
-      "provider": "China Aerospace Science and Technology Corporation",
-      "rocket": "Long March 4B",
-      "mission": {
-        "name": "Unknown Payload",
-        "description": "Details TBD.",
-        "type": "Unknown",
-        "orbit": "Unknown"
+        "name": "Gaofen 7-02",
+        "description": "Gaofen 7-02 is an optical satellite for mapping purposes for the National Administration of Surveying, Mapping, and Geoinformation of China (NASMG). It is similar to the earlier Gaofen 7.",
+        "type": "Earth Science",
+        "orbit": "Sun-Synchronous Orbit"
       },
       "pad": {
         "name": "Launch Complex 9",
@@ -101,7 +67,7 @@
           "country_code": "RU"
         }
       },
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/angara25201.2_image_20190224012254.jpeg",
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/angara_1.2_-_ko_image_20261211062959.jpg",
       "webcasts": [],
       "webcast_live": false
     },
@@ -112,9 +78,9 @@
       "window_start": "2026-12-11T14:00:00Z",
       "window_end": "2026-12-11T15:20:00Z",
       "status": {
-        "abbrev": "Go",
-        "name": "Go for Launch",
-        "description": "Current T-0 confirmed by official or reliable sources."
+        "abbrev": "In Flight",
+        "name": "Launch in Flight",
+        "description": "The launch vehicle has lifted off from the launchpad."
       },
       "probability": null,
       "provider": "SpaceX",
@@ -138,16 +104,16 @@
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
       "webcasts": [
         {
-          "title": "SCRUBBED - SpaceX - Falcon 9 - NROL-53 - SLC-4E - Vandenberg SFB, CA - December 10, 2026",
-          "url": "https://www.youtube.com/watch?v=M0POdCgWevQ"
+          "title": "SpaceX NROL-53",
+          "url": "https://www.youtube.com/watch?v=wTJnX7n0Vss"
         },
         {
-          "title": "SpaceX scrubs Falcon 9 rocket launch of secret mission for U.S. spy satellite agency from California",
-          "url": "https://www.youtube.com/watch?v=A98HPpLJ_VU"
+          "title": "Live: SpaceX Falcon 9 rocket launches secret mission for U.S. spy satellite agency from California",
+          "url": "https://www.youtube.com/watch?v=pWOkk3kEZ-c"
         },
         {
           "title": "NROL-53 Mission",
-          "url": "https://x.com/i/broadcasts/2kEKJMMMkmNnPq"
+          "url": "https://x.com/i/broadcasts/2rJRYjqaenZgAn"
         }
       ],
       "webcast_live": false
@@ -523,13 +489,13 @@
     {
       "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
       "name": "Falcon 9 Block 5 | Starlink Group 15-19",
-      "net": "2026-12-22T00:00:00Z",
-      "window_start": "2026-12-22T00:00:00Z",
-      "window_end": "2026-12-22T00:00:00Z",
+      "net": "2026-12-22T20:16:00Z",
+      "window_start": "2026-12-22T20:16:00Z",
+      "window_end": "2026-12-23T00:16:00Z",
       "status": {
-        "abbrev": "TBD",
-        "name": "To Be Determined",
-        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
+        "abbrev": "Go",
+        "name": "Go for Launch",
+        "description": "Current T-0 confirmed by official or reliable sources."
       },
       "probability": null,
       "provider": "SpaceX",
@@ -1308,40 +1274,6 @@
       "webcast_live": false
     },
     {
-      "id": "e59ff9a4-f72f-4841-8546-3c94346ecdba",
-      "name": "SSLV | AayulSAT-1A & others",
-      "net": "2026-12-31T00:00:00Z",
-      "window_start": "2026-12-31T00:00:00Z",
-      "window_end": "2026-12-31T00:00:00Z",
-      "status": {
-        "abbrev": "TBD",
-        "name": "To Be Determined",
-        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
-      },
-      "probability": null,
-      "provider": "Indian Space Research Organization",
-      "rocket": "SSLV",
-      "mission": {
-        "name": "AayulSAT-1A & others",
-        "description": "Ride-share launch of multiple satellites, including the in-orbit refueling demonstration satellite AayulSAT-1A from OrbitAID Aerospace. Other payload's identities TBD.",
-        "type": "Technology",
-        "orbit": "Low Earth Orbit"
-      },
-      "pad": {
-        "name": "Satish Dhawan Space Centre First Launch Pad",
-        "map_url": "https://www.google.com/maps?q=13.733,80.235",
-        "latitude": 13.733,
-        "longitude": 80.235,
-        "location": {
-          "name": "Satish Dhawan Space Centre, India",
-          "country_code": "IN"
-        }
-      },
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/sslv_image_20220912001724.jpeg",
-      "webcasts": [],
-      "webcast_live": false
-    },
-    {
       "id": "cf2647a7-e99a-4cbe-acab-a206a2f2fc3a",
       "name": "Vikram-I | NILA III & SCOPE",
       "net": "2026-12-31T00:00:00Z",
@@ -1716,6 +1648,40 @@
       "webcast_live": false
     },
     {
+      "id": "e59ff9a4-f72f-4841-8546-3c94346ecdba",
+      "name": "SSLV | AayulSAT-1A & others",
+      "net": "2027-01-31T00:00:00Z",
+      "window_start": "2027-01-31T00:00:00Z",
+      "window_end": "2027-01-31T00:00:00Z",
+      "status": {
+        "abbrev": "TBD",
+        "name": "To Be Determined",
+        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
+      },
+      "probability": null,
+      "provider": "Indian Space Research Organization",
+      "rocket": "SSLV",
+      "mission": {
+        "name": "AayulSAT-1A & others",
+        "description": "Ride-share launch of multiple satellites, including the in-orbit refueling demonstration satellite AayulSAT-1A from OrbitAID Aerospace. Other payload's identities TBD.",
+        "type": "Technology",
+        "orbit": "Low Earth Orbit"
+      },
+      "pad": {
+        "name": "Satish Dhawan Space Centre First Launch Pad",
+        "map_url": "https://www.google.com/maps?q=13.733,80.235",
+        "latitude": 13.733,
+        "longitude": 80.235,
+        "location": {
+          "name": "Satish Dhawan Space Centre, India",
+          "country_code": "IN"
+        }
+      },
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/sslv_image_20220912001724.jpeg",
+      "webcasts": [],
+      "webcast_live": false
+    },
+    {
       "id": "3ac1bd74-bf9a-4afe-ae00-3e1d180142dd",
       "name": "Astra Rocket 4 | Maiden Flight",
       "net": "2027-01-31T00:00:00Z",
@@ -2086,6 +2052,40 @@
         }
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz_2.1a_image_20230805184309.jpg",
+      "webcasts": [],
+      "webcast_live": false
+    },
+    {
+      "id": "c73425e7-d668-4b80-b123-39cff09b31d7",
+      "name": "Ariane 62 | Galileo L16 (FOC FM29 & FM30)",
+      "net": "2027-03-31T00:00:00Z",
+      "window_start": "2027-03-31T00:00:00Z",
+      "window_end": "2027-03-31T00:00:00Z",
+      "status": {
+        "abbrev": "TBD",
+        "name": "To Be Determined",
+        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
+      },
+      "probability": null,
+      "provider": "Arianespace",
+      "rocket": "Ariane 62",
+      "mission": {
+        "name": "Galileo L16 (FOC FM29 & FM30)",
+        "description": "Payload consists of two satellites for Europe's Galileo navigation system.",
+        "type": "Navigation",
+        "orbit": "Medium Earth Orbit"
+      },
+      "pad": {
+        "name": "Ariane Launch Area 4",
+        "map_url": "https://www.google.com/maps?q=5.256319,-52.786838",
+        "latitude": 5.256319,
+        "longitude": -52.786838,
+        "location": {
+          "name": "Guiana Space Centre, French Guiana",
+          "country_code": "GF"
+        }
+      },
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_20240711132056.jpeg",
       "webcasts": [],
       "webcast_live": false
     }
