@@ -1,52 +1,18 @@
 {
-  "generated": "2026-12-11T15:15:56Z",
+  "generated": "2026-12-12T09:41:21Z",
   "sample": false,
   "count": 60,
   "results": [
     {
-      "id": "4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
-      "name": "Long March 4B | Gaofen 7-02",
-      "net": "2026-12-11T03:11:00Z",
-      "window_start": "2026-12-11T03:03:00Z",
-      "window_end": "2026-12-11T03:31:00Z",
+      "id": "a2987e9d-6996-4d39-a386-4de61b3f122d",
+      "name": "Angara 1.2 | Kosmos (Unknown Payload)",
+      "net": "2026-12-11T13:30:00Z",
+      "window_start": "2026-12-11T06:00:00Z",
+      "window_end": "2026-12-11T21:00:00Z",
       "status": {
         "abbrev": "Success",
         "name": "Launch Successful",
         "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s)."
-      },
-      "probability": null,
-      "provider": "China Aerospace Science and Technology Corporation",
-      "rocket": "Long March 4B",
-      "mission": {
-        "name": "Gaofen 7-02",
-        "description": "Gaofen 7-02 is an optical satellite for mapping purposes for the National Administration of Surveying, Mapping, and Geoinformation of China (NASMG). It is similar to the earlier Gaofen 7.",
-        "type": "Earth Science",
-        "orbit": "Sun-Synchronous Orbit"
-      },
-      "pad": {
-        "name": "Launch Complex 9",
-        "map_url": "https://www.google.com/maps?q=38.863128,111.589567",
-        "latitude": 38.863128,
-        "longitude": 111.589567,
-        "location": {
-          "name": "Taiyuan Satellite Launch Center, People's Republic of China",
-          "country_code": "CN"
-        }
-      },
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_20251209044050.jpeg",
-      "webcasts": [],
-      "webcast_live": false
-    },
-    {
-      "id": "a2987e9d-6996-4d39-a386-4de61b3f122d",
-      "name": "Angara 1.2 | Kosmos (Unknown Payload)",
-      "net": "2026-12-11T06:00:00Z",
-      "window_start": "2026-12-11T06:00:00Z",
-      "window_end": "2026-12-11T21:00:00Z",
-      "status": {
-        "abbrev": "Go",
-        "name": "Go for Launch",
-        "description": "Current T-0 confirmed by official or reliable sources."
       },
       "probability": null,
       "provider": "Russian Space Forces",
@@ -78,9 +44,9 @@
       "window_start": "2026-12-11T14:00:00Z",
       "window_end": "2026-12-11T15:20:00Z",
       "status": {
-        "abbrev": "In Flight",
-        "name": "Launch in Flight",
-        "description": "The launch vehicle has lifted off from the launchpad."
+        "abbrev": "Success",
+        "name": "Launch Successful",
+        "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s)."
       },
       "probability": null,
       "provider": "SpaceX",
@@ -121,9 +87,9 @@
     {
       "id": "548df42c-ae26-4cc9-921a-f0042941911a",
       "name": "Electron | BlackSky Gen-3 6",
-      "net": "2026-12-12T12:45:00Z",
-      "window_start": "2026-12-12T12:45:00Z",
-      "window_end": "2026-12-12T14:35:00Z",
+      "net": "2026-12-13T12:15:00Z",
+      "window_start": "2026-12-13T12:15:00Z",
+      "window_end": "2026-12-13T14:35:00Z",
       "status": {
         "abbrev": "Go",
         "name": "Go for Launch",
@@ -187,6 +153,10 @@
         {
           "title": "GO! - SpaceX - Falcon 9 - USSF-321 - SLC-4E - Vandenberg SFB, CA - Space Affairs Live",
           "url": "https://www.youtube.com/watch?v=UBjU6bTe1iw"
+        },
+        {
+          "title": "SpaceX Launches Falcon 9 with USSF-321",
+          "url": "https://www.youtube.com/watch?v=xLMwPl33QMU"
         },
         {
           "title": "USSF-321 Mission",
@@ -299,21 +269,21 @@
     },
     {
       "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
-      "name": "Falcon 9 Block 5 | USSF-xxx (\"R-8\")",
+      "name": "Falcon 9 Block 5 | USSF-491",
       "net": "2026-12-17T02:21:00Z",
       "window_start": "2026-12-17T02:21:00Z",
       "window_end": "2026-12-17T06:21:00Z",
       "status": {
-        "abbrev": "TBC",
-        "name": "To Be Confirmed",
-        "description": "Awaiting official confirmation - current date is known with some certainty."
+        "abbrev": "Go",
+        "name": "Go for Launch",
+        "description": "Current T-0 confirmed by official or reliable sources."
       },
       "probability": null,
       "provider": "SpaceX",
       "rocket": "Falcon 9 Block 5",
       "mission": {
-        "name": "USSF-xxx (\"R-8\")",
-        "description": "Note: USSF official designation is TBD.\r\n\r\nA classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions.",
+        "name": "USSF-491",
+        "description": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions.",
         "type": "Government/Top Secret",
         "orbit": "Low Earth Orbit"
       },
@@ -328,7 +298,12 @@
         }
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
-      "webcasts": [],
+      "webcasts": [
+        {
+          "title": "USSF-491 Mission",
+          "url": "https://x.com/i/broadcasts/2lgXAnpmAebLqr"
+        }
+      ],
       "webcast_live": false
     },
     {
@@ -590,40 +565,6 @@
         }
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "webcasts": [],
-      "webcast_live": false
-    },
-    {
-      "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
-      "name": "Falcon 9 Block 5 | NROL-195",
-      "net": "2026-12-31T00:00:00Z",
-      "window_start": "2026-12-31T00:00:00Z",
-      "window_end": "2026-12-31T00:00:00Z",
-      "status": {
-        "abbrev": "TBD",
-        "name": "To Be Determined",
-        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
-      },
-      "probability": null,
-      "provider": "SpaceX",
-      "rocket": "Falcon 9 Block 5",
-      "mission": {
-        "name": "NROL-195",
-        "description": "Sixteenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
-        "type": "Government/Top Secret",
-        "orbit": "Low Earth Orbit"
-      },
-      "pad": {
-        "name": "Space Launch Complex 4E",
-        "map_url": "https://www.google.com/maps?q=34.632,-120.611",
-        "latitude": 34.632,
-        "longitude": -120.611,
-        "location": {
-          "name": "Vandenberg SFB, CA, USA",
-          "country_code": "US"
-        }
-      },
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_20241024165956.jpg",
       "webcasts": [],
       "webcast_live": false
     },
@@ -1682,6 +1623,40 @@
       "webcast_live": false
     },
     {
+      "id": "edede59d-b2c5-4596-8f5a-78230d7aca4b",
+      "name": "Starship | Starlink Group 30-1 (Starship Flight 17)",
+      "net": "2027-01-31T00:00:00Z",
+      "window_start": "2027-01-31T00:00:00Z",
+      "window_end": "2027-01-31T00:00:00Z",
+      "status": {
+        "abbrev": "TBD",
+        "name": "To Be Determined",
+        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
+      },
+      "probability": null,
+      "provider": "SpaceX",
+      "rocket": "Starship V3",
+      "mission": {
+        "name": "Starlink Group 30-1 (Starship Flight 17)",
+        "description": "17th test flight of the two-stage Starship launch vehicle and 6th flight of Starship V3. 4th Starship flight to deploy Starlink satellites (Starlink Group 30-1) into Low Earth Orbit. Currently planned to be the first ever Starship launch from Cape Canaveral, Florida.",
+        "type": "Communications",
+        "orbit": "Low Earth Orbit"
+      },
+      "pad": {
+        "name": "Launch Complex 39A Starship Pad",
+        "map_url": "https://www.google.com/maps?q=28.60822681,-80.60428186",
+        "latitude": 28.60822681,
+        "longitude": -80.60428186,
+        "location": {
+          "name": "Kennedy Space Center, FL, USA",
+          "country_code": "US"
+        }
+      },
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_20261118092530.jpeg",
+      "webcasts": [],
+      "webcast_live": false
+    },
+    {
       "id": "3ac1bd74-bf9a-4afe-ae00-3e1d180142dd",
       "name": "Astra Rocket 4 | Maiden Flight",
       "net": "2027-01-31T00:00:00Z",
@@ -2086,6 +2061,40 @@
         }
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_20240711132056.jpeg",
+      "webcasts": [],
+      "webcast_live": false
+    },
+    {
+      "id": "eda0f3bb-3a5e-438f-bdba-9dab2a86c281",
+      "name": "Electron | TSIS-2",
+      "net": "2027-03-31T00:00:00Z",
+      "window_start": "2027-03-31T00:00:00Z",
+      "window_end": "2027-03-31T00:00:00Z",
+      "status": {
+        "abbrev": "TBD",
+        "name": "To Be Determined",
+        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
+      },
+      "probability": null,
+      "provider": "Rocket Lab",
+      "rocket": "Electron",
+      "mission": {
+        "name": "TSIS-2",
+        "description": "The Total and Spectral Solar Irradiance Sensor 2 (TSIS-2) is a satellite designed by NASA to measure the Sun's energy input to Earth. TSIS-2 comprises two instruments, the Total Irradiance Monitor (TIM), and the spectral Irradiance Monitor (SIM). TIM measures total brightness and SIM measures spectral irradiance over a wavelength range that includes 96% of the energy in the solar spectrum. Both instruments are similar to those used for the TSIS-1 mission onboard the International Space Station.",
+        "type": "Astrophysics",
+        "orbit": "Sun-Synchronous Orbit"
+      },
+      "pad": {
+        "name": "Unknown Pad",
+        "map_url": null,
+        "latitude": -39.260881,
+        "longitude": 177.865826,
+        "location": {
+          "name": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+          "country_code": "NZ"
+        }
+      },
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
       "webcasts": [],
       "webcast_live": false
     }
