@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T21:48:12Z",
+  "generated": "2026-12-14T14:20:40Z",
   "sample": false,
   "count": 60,
   "results": [
@@ -10,9 +10,9 @@
       "window_start": "2026-12-14T00:11:00Z",
       "window_end": "2026-12-14T04:11:00Z",
       "status": {
-        "abbrev": "Go",
-        "name": "Go for Launch",
-        "description": "Current T-0 confirmed by official or reliable sources."
+        "abbrev": "Success",
+        "name": "Launch Successful",
+        "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s)."
       },
       "probability": null,
       "provider": "SpaceX",
@@ -36,8 +36,12 @@
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
       "webcasts": [
         {
-          "title": "GO! - SpaceX - Falcon 9 - USSF-321 - SLC-4E - Vandenberg SFB, CA - Space Affairs Live",
-          "url": "https://www.youtube.com/watch?v=UBjU6bTe1iw"
+          "title": "SpaceX USSF-321",
+          "url": "https://www.youtube.com/watch?v=XZOgRpGg8hc"
+        },
+        {
+          "title": "SpaceX Falcon 9 rocket launches U.S. Space Force satellites from Vandenberg, California",
+          "url": "https://www.youtube.com/watch?v=7TI9xdmhjt0"
         },
         {
           "title": "SpaceX Launches Falcon 9 with USSF-321",
@@ -52,20 +56,20 @@
     },
     {
       "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
-      "name": "Long March 12 | SatNet LEO Group TBD?",
+      "name": "Long March 12 | SatNet LEO Group 31",
       "net": "2026-12-14T07:25:00Z",
       "window_start": "2026-12-14T07:18:00Z",
       "window_end": "2026-12-14T07:48:00Z",
       "status": {
-        "abbrev": "Go",
-        "name": "Go for Launch",
-        "description": "Current T-0 confirmed by official or reliable sources."
+        "abbrev": "Success",
+        "name": "Launch Successful",
+        "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s)."
       },
       "probability": null,
       "provider": "China Aerospace Science and Technology Corporation",
       "rocket": "Long March 12",
       "mission": {
-        "name": "SatNet LEO Group TBD?",
+        "name": "SatNet LEO Group 31",
         "description": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites.",
         "type": "Communications",
         "orbit": "Low Earth Orbit"
@@ -81,26 +85,35 @@
         }
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-12_on_its_la_image_20241128132937.jpg",
-      "webcasts": [],
+      "webcasts": [
+        {
+          "title": "Live: Long March 12 Launches SatNet LEO Group 31 (No Commentary)",
+          "url": "https://www.youtube.com/watch?v=f_72kKO26wk"
+        },
+        {
+          "title": "Watch Long March 12 Launch SatNet LEO Group 31 from Wenchang, LIVE!!",
+          "url": "https://www.youtube.com/watch?v=olmTsPOEWuA"
+        }
+      ],
       "webcast_live": false
     },
     {
       "id": "548df42c-ae26-4cc9-921a-f0042941911a",
-      "name": "Electron | BlackSky Gen-3 6",
-      "net": "2026-12-14T12:00:00Z",
+      "name": "Electron | Insight In Shining Armor (BlackSky Gen-3 6)",
+      "net": "2026-12-14T12:34:00Z",
       "window_start": "2026-12-14T11:45:00Z",
       "window_end": "2026-12-14T14:35:00Z",
       "status": {
-        "abbrev": "Go",
-        "name": "Go for Launch",
-        "description": "Current T-0 confirmed by official or reliable sources."
+        "abbrev": "Success",
+        "name": "Launch Successful",
+        "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s)."
       },
       "probability": null,
       "provider": "Rocket Lab",
       "rocket": "Electron",
       "mission": {
-        "name": "BlackSky Gen-3 6",
-        "description": "Note: Payload and customer identities are uncertain.\r\n\r\n6th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
+        "name": "Insight In Shining Armor (BlackSky Gen-3 6)",
+        "description": "Note: Payload and customer identities were not publicly announced.\r\n\r\n6th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
         "type": "Earth Science",
         "orbit": "Low Earth Orbit"
       },
@@ -115,40 +128,6 @@
         }
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
-      "webcasts": [],
-      "webcast_live": false
-    },
-    {
-      "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
-      "name": "Kinetica 1 | Unknown Payload",
-      "net": "2026-12-15T03:15:00Z",
-      "window_start": "2026-12-15T03:11:00Z",
-      "window_end": "2026-12-15T04:26:00Z",
-      "status": {
-        "abbrev": "Go",
-        "name": "Go for Launch",
-        "description": "Current T-0 confirmed by official or reliable sources."
-      },
-      "probability": null,
-      "provider": "CAS Space",
-      "rocket": "Kinetica 1",
-      "mission": {
-        "name": "Unknown Payload",
-        "description": "Details TBD.",
-        "type": "Unknown",
-        "orbit": "Unknown"
-      },
-      "pad": {
-        "name": "Yellow Sea (launch location 6)",
-        "map_url": "https://www.google.com/maps?q=35.15%2C120.766667",
-        "latitude": 35.15,
-        "longitude": 120.766667,
-        "location": {
-          "name": "Haiyang Oriental Spaceport",
-          "country_code": "CN"
-        }
-      },
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/zhongke-1a_image_20220912002218.png",
       "webcasts": [],
       "webcast_live": false
     },
@@ -187,6 +166,40 @@
       "webcast_live": false
     },
     {
+      "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
+      "name": "Kinetica 1 | Unknown Payload",
+      "net": "2026-12-16T03:15:00Z",
+      "window_start": "2026-12-16T03:11:00Z",
+      "window_end": "2026-12-16T04:26:00Z",
+      "status": {
+        "abbrev": "Go",
+        "name": "Go for Launch",
+        "description": "Current T-0 confirmed by official or reliable sources."
+      },
+      "probability": null,
+      "provider": "CAS Space",
+      "rocket": "Kinetica 1",
+      "mission": {
+        "name": "Unknown Payload",
+        "description": "Details TBD.",
+        "type": "Unknown",
+        "orbit": "Unknown"
+      },
+      "pad": {
+        "name": "Yellow Sea (launch location 6)",
+        "map_url": "https://www.google.com/maps?q=35.15%2C120.766667",
+        "latitude": 35.15,
+        "longitude": 120.766667,
+        "location": {
+          "name": "Haiyang Oriental Spaceport",
+          "country_code": "CN"
+        }
+      },
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/zhongke-1a_image_20220912002218.png",
+      "webcasts": [],
+      "webcast_live": false
+    },
+    {
       "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
       "name": "Falcon 9 Block 5 | USSF-491",
       "net": "2026-12-17T02:21:00Z",
@@ -218,6 +231,10 @@
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
       "webcasts": [
+        {
+          "title": "GO! - SpaceX - Falcon 9 - USSF-491 - SLC-4E - Vandenberg SFB, CA - Space Affairs Live",
+          "url": "https://www.youtube.com/watch?v=-ViTRYm3coQ"
+        },
         {
           "title": "USSF-491 Mission",
           "url": "https://x.com/i/broadcasts/2lgXAnpmAebLqr"
@@ -262,10 +279,48 @@
           "url": "https://www.youtube.com/watch?v=hVEwA7QldlU"
         },
         {
+          "title": "MetOp-SG-B1 launch on Ariane 6 (Official broadcast)",
+          "url": "https://www.youtube.com/watch?v=bb47_l6WIGs"
+        },
+        {
           "title": "Vol VA272 | Metop-SGB1 | Ariane 6 I Arianespace",
           "url": "https://www.youtube.com/watch?v=AD0MyjLVnMw"
         }
       ],
+      "webcast_live": false
+    },
+    {
+      "id": "71b49ac5-941f-4804-9943-e9346877914a",
+      "name": "Long March 6A | Unknown Payload",
+      "net": "2026-12-18T17:10:00Z",
+      "window_start": "2026-12-18T17:04:00Z",
+      "window_end": "2026-12-18T17:25:00Z",
+      "status": {
+        "abbrev": "Go",
+        "name": "Go for Launch",
+        "description": "Current T-0 confirmed by official or reliable sources."
+      },
+      "probability": null,
+      "provider": "China Aerospace Science and Technology Corporation",
+      "rocket": "Long March 6A",
+      "mission": {
+        "name": "Unknown Payload",
+        "description": "Details TBD.",
+        "type": "Unknown",
+        "orbit": "Unknown"
+      },
+      "pad": {
+        "name": "Launch Complex 9A",
+        "map_url": "https://www.google.com/maps?q=38.8583,111.5802",
+        "latitude": 38.8583,
+        "longitude": 111.5802,
+        "location": {
+          "name": "Taiyuan Satellite Launch Center, People's Republic of China",
+          "country_code": "CN"
+        }
+      },
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_6a__image_20251209050223.jpeg",
+      "webcasts": [],
       "webcast_live": false
     },
     {
@@ -300,6 +355,10 @@
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
       "webcasts": [
+        {
+          "title": "GO! - SpaceX - Falcon 9 - Amazon LEO (LF-04) - SLC-40 - Cape Canaveral SFS - Space Affairs Live",
+          "url": "https://www.youtube.com/watch?v=XjiPXy16CPo"
+        },
         {
           "title": "LF-04 Mission",
           "url": "https://x.com/i/broadcasts/2LPQLRpKyvnjvj"
@@ -339,6 +398,10 @@
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
       "webcasts": [
+        {
+          "title": "GO! - SpaceX - Falcon 9 - Starlink 15-21 - SLC-4E - Vandenberg SFB, CA - Space Affairs Live",
+          "url": "https://www.youtube.com/watch?v=z9uME3O2xHk"
+        },
         {
           "title": "Starlink Mission",
           "url": "https://x.com/i/broadcasts/2dKrPqEaKJeVlP"
@@ -413,6 +476,10 @@
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
       "webcasts": [
         {
+          "title": "GO! - SpaceX - Falcon 9 - Starlink 15-19 - SLC-4E - Vandenberg SFB, CA - Space Affairs Live",
+          "url": "https://www.youtube.com/watch?v=sS0NXLyR0k4"
+        },
+        {
           "title": "Starlink Mission",
           "url": "https://x.com/i/broadcasts/2LPlgaVYRjNkQa"
         }
@@ -422,13 +489,13 @@
     {
       "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
       "name": "Vega-C | IRIDE 1",
-      "net": "2026-12-23T00:00:00Z",
-      "window_start": "2026-12-23T00:00:00Z",
-      "window_end": "2026-12-23T00:00:00Z",
+      "net": "2026-12-23T09:44:00Z",
+      "window_start": "2026-12-23T09:44:00Z",
+      "window_end": "2026-12-23T09:44:00Z",
       "status": {
-        "abbrev": "TBD",
-        "name": "To Be Determined",
-        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
+        "abbrev": "TBC",
+        "name": "To Be Confirmed",
+        "description": "Awaiting official confirmation - current date is known with some certainty."
       },
       "probability": null,
       "provider": "Avio S.p.A",
@@ -2048,40 +2115,6 @@
         }
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_20241221043403.jpg",
-      "webcasts": [],
-      "webcast_live": false
-    },
-    {
-      "id": "11b218b1-5e40-4b9d-854e-50320299239d",
-      "name": "Falcon 9 Block 5 | BlueBird 14-16 (Block 2 #9-11)",
-      "net": "2027-03-31T00:00:00Z",
-      "window_start": "2027-03-31T00:00:00Z",
-      "window_end": "2027-03-31T00:00:00Z",
-      "status": {
-        "abbrev": "TBD",
-        "name": "To Be Determined",
-        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
-      },
-      "probability": null,
-      "provider": "SpaceX",
-      "rocket": "Falcon 9 Block 5",
-      "mission": {
-        "name": "BlueBird 14-16 (Block 2 #9-11)",
-        "description": "AST SpaceMobile’s Block 2 BlueBird satellites are designed to deliver up to 10 times the bandwidth capacity of the BlueBird Block 1 satellites, required to achieve 24/7 continuous cellular broadband service coverage in the United States, with beams designed to support a capacity of up to 40 MHz, enabling peak data transmission speeds up to 120 Mbps, supporting voice, full data and video applications. The Block 2 BlueBirds, featuring as large as 2400 square foot communications arrays, will be the largest satellites ever commercially deployed in Low Earth orbit once launched.\r\n\r\nThis launch will feature 3 satellites.",
-        "type": "Communications",
-        "orbit": "Low Earth Orbit"
-      },
-      "pad": {
-        "name": "Space Launch Complex 40",
-        "map_url": "https://www.google.com/maps?q=28.56194122,-80.57735736",
-        "latitude": 28.56194122,
-        "longitude": -80.57735736,
-        "location": {
-          "name": "Cape Canaveral SFS, FL, USA",
-          "country_code": "US"
-        }
-      },
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/f9_on_slc-40_2_image_20240919072420.jpg",
       "webcasts": [],
       "webcast_live": false
     }
