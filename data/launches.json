@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T22:05:41Z",
+  "generated": "2026-12-19T05:22:13Z",
   "sample": false,
   "count": 60,
   "results": [
@@ -74,12 +74,55 @@
           "url": "https://www.youtube.com/watch?v=XjiPXy16CPo"
         },
         {
-          "title": "SpaceX Launches Falcon 9 with Amazon LEO (LF-04)",
-          "url": "https://www.youtube.com/watch?v=y1ltvm3biZM"
+          "title": "Live: SpaceX Falcon 9 rocket launches from Cape Canaveral with Amazon Leo satellites",
+          "url": "https://www.youtube.com/watch?v=DS0Njsyy3ts"
         },
         {
           "title": "LF-04 Mission",
           "url": "https://x.com/i/broadcasts/2LPQLRpKyvnjvj"
+        }
+      ],
+      "webcast_live": false
+    },
+    {
+      "id": "22e117bf-041c-49d5-9d09-7b180036e143",
+      "name": "Ariane 62 | Metop-SG B1",
+      "net": "2026-12-20T00:36:00Z",
+      "window_start": "2026-12-20T00:36:00Z",
+      "window_end": "2026-12-20T00:36:00Z",
+      "status": {
+        "abbrev": "Go",
+        "name": "Go for Launch",
+        "description": "Current T-0 confirmed by official or reliable sources."
+      },
+      "probability": null,
+      "provider": "Arianespace",
+      "rocket": "Ariane 62",
+      "mission": {
+        "name": "Metop-SG B1",
+        "description": "Second of EUMETSAT's second generation of Metop weather satellites.",
+        "type": "Earth Science",
+        "orbit": "Sun-Synchronous Orbit"
+      },
+      "pad": {
+        "name": "Ariane Launch Area 4",
+        "map_url": "https://www.google.com/maps?q=5.256319,-52.786838",
+        "latitude": 5.256319,
+        "longitude": -52.786838,
+        "location": {
+          "name": "Guiana Space Centre, French Guiana",
+          "country_code": "GF"
+        }
+      },
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_20240711132056.jpeg",
+      "webcasts": [
+        {
+          "title": "Flight VA272 | Metop-SGB1 | Ariane 6 | Arianespace",
+          "url": "https://www.youtube.com/watch?v=mBuMJ2oDjbQ"
+        },
+        {
+          "title": "Vol VA272 | Metop-SGB1 | Ariane 6 I Arianespace",
+          "url": "https://www.youtube.com/watch?v=PK3ktub36WM"
         }
       ],
       "webcast_live": false
@@ -488,53 +531,6 @@
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-12_on_its_la_image_20241128132937.jpg",
       "webcasts": [],
-      "webcast_live": false
-    },
-    {
-      "id": "22e117bf-041c-49d5-9d09-7b180036e143",
-      "name": "Ariane 62 | Metop-SG B1",
-      "net": "2026-12-31T00:00:00Z",
-      "window_start": "2026-12-31T00:00:00Z",
-      "window_end": "2026-12-31T00:00:00Z",
-      "status": {
-        "abbrev": "TBD",
-        "name": "To Be Determined",
-        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
-      },
-      "probability": null,
-      "provider": "Arianespace",
-      "rocket": "Ariane 62",
-      "mission": {
-        "name": "Metop-SG B1",
-        "description": "Second of EUMETSAT's second generation of Metop weather satellites.",
-        "type": "Earth Science",
-        "orbit": "Sun-Synchronous Orbit"
-      },
-      "pad": {
-        "name": "Ariane Launch Area 4",
-        "map_url": "https://www.google.com/maps?q=5.256319,-52.786838",
-        "latitude": 5.256319,
-        "longitude": -52.786838,
-        "location": {
-          "name": "Guiana Space Centre, French Guiana",
-          "country_code": "GF"
-        }
-      },
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_20240711132056.jpeg",
-      "webcasts": [
-        {
-          "title": "Flight VA272 | Metop-SGB1 | Ariane 6 | Arianespace",
-          "url": "https://www.youtube.com/watch?v=hVEwA7QldlU"
-        },
-        {
-          "title": "MetOp-SG-B1 launch on Ariane 6 (Official broadcast)",
-          "url": "https://www.youtube.com/watch?v=bb47_l6WIGs"
-        },
-        {
-          "title": "Vol VA272 | Metop-SGB1 | Ariane 6 I Arianespace",
-          "url": "https://www.youtube.com/watch?v=AD0MyjLVnMw"
-        }
-      ],
       "webcast_live": false
     },
     {
