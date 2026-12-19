@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T05:22:13Z",
+  "generated": "2026-12-19T12:22:00Z",
   "sample": false,
   "count": 60,
   "results": [
@@ -40,15 +40,15 @@
     {
       "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
       "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
-      "net": "2026-12-19T08:53:00Z",
-      "window_start": "2026-12-19T08:53:00Z",
+      "net": "2026-12-19T11:18:00Z",
+      "window_start": "2026-12-19T08:54:00Z",
       "window_end": "2026-12-19T11:18:00Z",
       "status": {
-        "abbrev": "Go",
-        "name": "Go for Launch",
-        "description": "Current T-0 confirmed by official or reliable sources."
+        "abbrev": "In Flight",
+        "name": "Launch in Flight",
+        "description": "The launch vehicle has lifted off from the launchpad."
       },
-      "probability": 55,
+      "probability": 70,
       "provider": "SpaceX",
       "rocket": "Falcon 9 Block 5",
       "mission": {
@@ -70,8 +70,8 @@
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
       "webcasts": [
         {
-          "title": "GO! - SpaceX - Falcon 9 - Amazon LEO (LF-04) - SLC-40 - Cape Canaveral SFS - Space Affairs Live",
-          "url": "https://www.youtube.com/watch?v=XjiPXy16CPo"
+          "title": "SpaceX Amazon Leo (LF-04)",
+          "url": "https://www.youtube.com/watch?v=8aPGY741lMg"
         },
         {
           "title": "Live: SpaceX Falcon 9 rocket launches from Cape Canaveral with Amazon Leo satellites",
@@ -119,6 +119,10 @@
         {
           "title": "Flight VA272 | Metop-SGB1 | Ariane 6 | Arianespace",
           "url": "https://www.youtube.com/watch?v=mBuMJ2oDjbQ"
+        },
+        {
+          "title": "MetOp-SG-B1 launch on Ariane 6 (Official broadcast)",
+          "url": "https://www.youtube.com/watch?v=KctsOOi_jis"
         },
         {
           "title": "Vol VA272 | Metop-SGB1 | Ariane 6 I Arianespace",
@@ -395,13 +399,13 @@
     {
       "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
       "name": "Long March 4B | Unknown Payload",
-      "net": "2026-12-26T10:00:00Z",
-      "window_start": "2026-12-26T10:00:00Z",
-      "window_end": "2026-12-26T13:00:00Z",
+      "net": "2026-12-26T11:40:00Z",
+      "window_start": "2026-12-26T11:32:00Z",
+      "window_end": "2026-12-26T11:54:00Z",
       "status": {
-        "abbrev": "TBC",
-        "name": "To Be Confirmed",
-        "description": "Awaiting official confirmation - current date is known with some certainty."
+        "abbrev": "Go",
+        "name": "Go for Launch",
+        "description": "Current T-0 confirmed by official or reliable sources."
       },
       "probability": null,
       "provider": "China Aerospace Science and Technology Corporation",
