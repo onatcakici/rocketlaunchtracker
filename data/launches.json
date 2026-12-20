@@ -1,55 +1,8 @@
 {
-  "generated": "2026-12-20T05:11:18Z",
+  "generated": "2026-12-20T12:28:35Z",
   "sample": false,
   "count": 60,
   "results": [
-    {
-      "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
-      "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
-      "net": "2026-12-19T11:18:00Z",
-      "window_start": "2026-12-19T08:54:00Z",
-      "window_end": "2026-12-19T11:18:00Z",
-      "status": {
-        "abbrev": "Success",
-        "name": "Launch Successful",
-        "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s)."
-      },
-      "probability": 70,
-      "provider": "SpaceX",
-      "rocket": "Falcon 9 Block 5",
-      "mission": {
-        "name": "Amazon Leo (LF-04)",
-        "description": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.\r\n\r\nThis launch will carry 24 satellites to orbit.",
-        "type": "Communications",
-        "orbit": "Low Earth Orbit"
-      },
-      "pad": {
-        "name": "Space Launch Complex 40",
-        "map_url": "https://www.google.com/maps?q=28.56194122,-80.57735736",
-        "latitude": 28.56194122,
-        "longitude": -80.57735736,
-        "location": {
-          "name": "Cape Canaveral SFS, FL, USA",
-          "country_code": "US"
-        }
-      },
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "webcasts": [
-        {
-          "title": "SpaceX Amazon Leo (LF-04)",
-          "url": "https://www.youtube.com/watch?v=8aPGY741lMg"
-        },
-        {
-          "title": "Live: SpaceX Falcon 9 rocket launches from Cape Canaveral with Amazon Leo satellites",
-          "url": "https://www.youtube.com/watch?v=DS0Njsyy3ts"
-        },
-        {
-          "title": "LF-04 Mission",
-          "url": "https://x.com/i/broadcasts/2LPQLRpKyvnjvj"
-        }
-      ],
-      "webcast_live": false
-    },
     {
       "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
       "name": "Falcon 9 Block 5 | Starlink Group 15-21",
@@ -2110,6 +2063,40 @@
         }
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20251102082912.jpg",
+      "webcasts": [],
+      "webcast_live": false
+    },
+    {
+      "id": "0d7dd3ae-0750-49be-a6ef-db40fd6ec5a5",
+      "name": "Falcon 9 Block 5 | Turkish Lunar Mission-1 (TLM-1)",
+      "net": "2027-04-30T00:00:00Z",
+      "window_start": "2027-04-30T00:00:00Z",
+      "window_end": "2027-04-30T00:00:00Z",
+      "status": {
+        "abbrev": "TBD",
+        "name": "To Be Determined",
+        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
+      },
+      "probability": null,
+      "provider": "SpaceX",
+      "rocket": "Falcon 9 Block 5",
+      "mission": {
+        "name": "Turkish Lunar Mission-1 (TLM-1)",
+        "description": "Turkish Lunar Mission-1 (TLM-1) is the first Turkish lunar exploration spacecraft mission. The TLM-1 spacecraft will operate for at least 3 months (possibly extended to 6) in a 100-km circular lunar orbit above the lunar surface before concluding its mission with a controlled crash landing. It will test the 1st Turkish spacecraft hybrid propulsion system and collect data about the Moon's water, magnetic activity and radiation.\r\n\r\nScientific payload are as follows:\r\n* Lunar Neutrals Telescope (LNT)\r\n* Lunar Narrow Field of View Radiometer (LNR)\r\n* Radiation Calorimeter\r\n* Radiation Dosimeter\r\n* High Resolution Camera\r\n* Wide Angle Video Camera\r\n* Vision Based Navigation System.",
+        "type": "Planetary Science",
+        "orbit": "Lunar Orbit"
+      },
+      "pad": {
+        "name": "Space Launch Complex 40",
+        "map_url": "https://www.google.com/maps?q=28.56194122,-80.57735736",
+        "latitude": 28.56194122,
+        "longitude": -80.57735736,
+        "location": {
+          "name": "Cape Canaveral SFS, FL, USA",
+          "country_code": "US"
+        }
+      },
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
       "webcasts": [],
       "webcast_live": false
     }
