@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T05:48:26Z",
+  "generated": "2026-12-21T15:37:17Z",
   "sample": false,
   "count": 60,
   "results": [
@@ -79,7 +79,7 @@
     {
       "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
       "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-      "net": "2026-12-21T21:00:00Z",
+      "net": "2026-12-21T21:01:35Z",
       "window_start": "2026-12-21T21:00:00Z",
       "window_end": "2026-12-21T22:15:00Z",
       "status": {
@@ -109,24 +109,24 @@
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_20261118092530.jpeg",
       "webcasts": [
         {
-          "title": "SCRUBBED - SpaceX - Starship - Flight 16 - Starlink 31-3 - Pad 2 - Starbase, TX - December 20, 2026",
-          "url": "https://www.youtube.com/watch?v=xf5Wf5uXIdI"
+          "title": "GO! - SpaceX - Starship - Flight 16 - Starlink 31-3 - Pad 2 - Starbase, TX - Space Affairs Live",
+          "url": "https://www.youtube.com/watch?v=sZ1Q-9AcoAs"
         },
         {
           "title": "Starship Flight 16",
-          "url": "https://x.com/i/broadcasts/2MELkbklKBlopK"
+          "url": "https://x.com/i/broadcasts/2YRrVkRznZoApm"
         },
         {
-          "title": "SpaceX Starship Flight 16 launch scrubbed (Dec. 20, 2026)",
-          "url": "https://www.youtube.com/watch?v=kzja17_1Lmc"
+          "title": "Watch Live: SpaceX Starship launch plus double catch planned",
+          "url": "https://www.youtube.com/watch?v=7A95TdC6PCg"
         },
         {
-          "title": "[SCRUB] SPACEX LAUNCHES STARSHIP FLIGHT 16 - Launch & Booster Catch Attempt",
-          "url": "https://www.youtube.com/watch?v=HP8cnsgYsn8"
+          "title": "SPACEX LAUNCHES STARSHIP FLIGHT 16 - Launch & Booster Catch Attempt 2",
+          "url": "https://www.youtube.com/watch?v=Mx-Z-yyhORk"
         },
         {
-          "title": "[SCRUBBED] Watch Starship Flight 16 Launch and Booster Catch(?)",
-          "url": "https://www.youtube.com/watch?v=4JHyMzjx-o4"
+          "title": "Watch Starship Flight 16 Launch and Booster Catch(?)",
+          "url": "https://www.youtube.com/watch?v=fMIxeBzASrA"
         }
       ],
       "webcast_live": false
