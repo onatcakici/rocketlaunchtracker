@@ -1,24 +1,24 @@
 {
-  "generated": "2026-12-20T21:41:44Z",
+  "generated": "2026-12-21T05:48:26Z",
   "sample": false,
   "count": 60,
   "results": [
     {
       "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
-      "name": "Long March 8A | SatNet LEO Group TBD?",
-      "net": "2026-12-21T00:40:00Z",
+      "name": "Long March 8A | SatNet LEO Group 32",
+      "net": "2026-12-21T00:46:00Z",
       "window_start": "2026-12-21T00:35:00Z",
       "window_end": "2026-12-21T01:00:00Z",
       "status": {
-        "abbrev": "Go",
-        "name": "Go for Launch",
-        "description": "Current T-0 confirmed by official or reliable sources."
+        "abbrev": "Success",
+        "name": "Launch Successful",
+        "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s)."
       },
       "probability": null,
       "provider": "China Aerospace Science and Technology Corporation",
       "rocket": "Long March 8A",
       "mission": {
-        "name": "SatNet LEO Group TBD?",
+        "name": "SatNet LEO Group 32",
         "description": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites.",
         "type": "Communications",
         "orbit": "Low Earth Orbit"
@@ -34,7 +34,12 @@
         }
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-8a_launch_2_image_20251206093107.jpeg",
-      "webcasts": [],
+      "webcasts": [
+        {
+          "title": "LIVE: Long March 8A Launches SatNet LEO Group 32 from Wenchang!! (Ambient Audio)",
+          "url": "https://www.youtube.com/watch?v=uTAbVj1D3vQ"
+        }
+      ],
       "webcast_live": false
     },
     {
@@ -124,7 +129,7 @@
           "url": "https://www.youtube.com/watch?v=4JHyMzjx-o4"
         }
       ],
-      "webcast_live": true
+      "webcast_live": false
     },
     {
       "id": "22e117bf-041c-49d5-9d09-7b180036e143",
@@ -176,9 +181,9 @@
     {
       "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
       "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
-      "net": "2026-12-22T01:45:00Z",
-      "window_start": "2026-12-22T01:45:00Z",
-      "window_end": "2026-12-22T01:45:00Z",
+      "net": "2026-12-23T01:45:00Z",
+      "window_start": "2026-12-23T01:45:00Z",
+      "window_end": "2026-12-23T01:45:00Z",
       "status": {
         "abbrev": "Go",
         "name": "Go for Launch",
