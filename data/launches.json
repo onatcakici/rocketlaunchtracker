@@ -1,47 +1,8 @@
 {
-  "generated": "2026-12-22T00:43:02Z",
+  "generated": "2026-12-22T14:12:18Z",
   "sample": false,
   "count": 60,
   "results": [
-    {
-      "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
-      "name": "Long March 8A | SatNet LEO Group 32",
-      "net": "2026-12-21T00:46:00Z",
-      "window_start": "2026-12-21T00:35:00Z",
-      "window_end": "2026-12-21T01:00:00Z",
-      "status": {
-        "abbrev": "Success",
-        "name": "Launch Successful",
-        "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s)."
-      },
-      "probability": null,
-      "provider": "China Aerospace Science and Technology Corporation",
-      "rocket": "Long March 8A",
-      "mission": {
-        "name": "SatNet LEO Group 32",
-        "description": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites.",
-        "type": "Communications",
-        "orbit": "Low Earth Orbit"
-      },
-      "pad": {
-        "name": "Commercial LC-1",
-        "map_url": "https://www.google.com/maps?q=19.597275,110.930753",
-        "latitude": 19.597275,
-        "longitude": 110.930753,
-        "location": {
-          "name": "Wenchang Space Launch Site, People's Republic of China",
-          "country_code": "CN"
-        }
-      },
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-8a_launch_2_image_20251206093107.jpeg",
-      "webcasts": [
-        {
-          "title": "LIVE: Long March 8A Launches SatNet LEO Group 32 from Wenchang!! (Ambient Audio)",
-          "url": "https://www.youtube.com/watch?v=uTAbVj1D3vQ"
-        }
-      ],
-      "webcast_live": false
-    },
     {
       "id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
       "name": "Kuaizhou 1A | CentiSpace-1 Group 07-01 & 02",
@@ -79,7 +40,7 @@
     {
       "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
       "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-      "net": "2026-12-21T21:13:56Z",
+      "net": "2026-12-21T21:13:57Z",
       "window_start": "2026-12-21T21:00:00Z",
       "window_end": "2026-12-21T22:15:00Z",
       "status": {
@@ -109,7 +70,7 @@
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_20261118092530.jpeg",
       "webcasts": [
         {
-          "title": "GO! - SpaceX - Starship - Flight 16 - Starlink 31-3 - Pad 2 - Starbase, TX - Space Affairs Live",
+          "title": "SpaceX - Starship - Flight 16 - Starlink 31-3 - Pad 2 - Starbase, TX - December 21, 2026",
           "url": "https://www.youtube.com/watch?v=sZ1Q-9AcoAs"
         },
         {
@@ -129,7 +90,7 @@
           "url": "https://www.youtube.com/watch?v=fMIxeBzASrA"
         }
       ],
-      "webcast_live": true
+      "webcast_live": false
     },
     {
       "id": "22e117bf-041c-49d5-9d09-7b180036e143",
@@ -290,6 +251,40 @@
       "webcast_live": false
     },
     {
+      "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
+      "name": "Electron | BlackSky Gen-3 7",
+      "net": "2026-12-26T05:15:00Z",
+      "window_start": "2026-12-26T05:15:00Z",
+      "window_end": "2026-12-26T15:00:00Z",
+      "status": {
+        "abbrev": "TBC",
+        "name": "To Be Confirmed",
+        "description": "Awaiting official confirmation - current date is known with some certainty."
+      },
+      "probability": null,
+      "provider": "Rocket Lab",
+      "rocket": "Electron",
+      "mission": {
+        "name": "BlackSky Gen-3 7",
+        "description": "Note: Payload and customer identities uncertain and is per launch drop zones locations, TBC.\r\n\r\n\r\n7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
+        "type": "Earth Science",
+        "orbit": "Low Earth Orbit"
+      },
+      "pad": {
+        "name": "Unknown Pad",
+        "map_url": null,
+        "latitude": -39.260881,
+        "longitude": 177.865826,
+        "location": {
+          "name": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+          "country_code": "NZ"
+        }
+      },
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
+      "webcasts": [],
+      "webcast_live": false
+    },
+    {
       "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
       "name": "Vega-C | IRIDE 1",
       "net": "2026-12-26T09:44:25Z",
@@ -359,29 +354,29 @@
     },
     {
       "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
-      "name": "Smart Dragon 3 | Unknown Payload",
-      "net": "2026-12-27T00:00:00Z",
-      "window_start": "2026-12-27T00:00:00Z",
-      "window_end": "2026-12-27T04:00:00Z",
+      "name": "Smart Dragon 3 | Geely Constellation Group 07?",
+      "net": "2026-12-27T00:50:00Z",
+      "window_start": "2026-12-27T00:41:00Z",
+      "window_end": "2026-12-27T01:02:00Z",
       "status": {
-        "abbrev": "TBC",
-        "name": "To Be Confirmed",
-        "description": "Awaiting official confirmation - current date is known with some certainty."
+        "abbrev": "Go",
+        "name": "Go for Launch",
+        "description": "Current T-0 confirmed by official or reliable sources."
       },
       "probability": null,
       "provider": "China Rocket Co. Ltd.",
       "rocket": "Smart Dragon 3",
       "mission": {
-        "name": "Unknown Payload",
-        "description": "Details TBD.",
-        "type": "Unknown",
-        "orbit": "Unknown"
+        "name": "Geely Constellation Group 07?",
+        "description": "12 LEO communications satellites for Chinese car manufacturer Geely Automotive for testing autonomous driving/inter-vehicle communication services. They also carry payloads for ocean observation.",
+        "type": "Communications",
+        "orbit": "Low Earth Orbit"
       },
       "pad": {
-        "name": "Rizhao offshore launch location",
-        "map_url": "https://www.google.com/maps?q=35.391667,119.598667",
-        "latitude": 35.391667,
-        "longitude": 119.598667,
+        "name": "Haiyang offshore launch location",
+        "map_url": "https://www.google.com/maps?q=36.631333,121.198361",
+        "latitude": 36.631333,
+        "longitude": 121.198361,
         "location": {
           "name": "Haiyang Oriental Spaceport",
           "country_code": "CN"
@@ -509,40 +504,6 @@
           "url": "https://x.com/i/broadcasts/2LPlgaVYRjNkQa"
         }
       ],
-      "webcast_live": false
-    },
-    {
-      "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
-      "name": "Electron | BlackSky Gen-3 7",
-      "net": "2026-12-31T00:00:00Z",
-      "window_start": "2026-12-31T00:00:00Z",
-      "window_end": "2026-12-31T00:00:00Z",
-      "status": {
-        "abbrev": "TBD",
-        "name": "To Be Determined",
-        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
-      },
-      "probability": null,
-      "provider": "Rocket Lab",
-      "rocket": "Electron",
-      "mission": {
-        "name": "BlackSky Gen-3 7",
-        "description": "BlackSky Gen-3 Earth-imaging satellites",
-        "type": "Earth Science",
-        "orbit": "Low Earth Orbit"
-      },
-      "pad": {
-        "name": "Unknown Pad",
-        "map_url": null,
-        "latitude": -39.260881,
-        "longitude": 177.865826,
-        "location": {
-          "name": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-          "country_code": "NZ"
-        }
-      },
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
-      "webcasts": [],
       "webcast_live": false
     },
     {
@@ -1124,6 +1085,40 @@
       "webcast_live": false
     },
     {
+      "id": "2cbdca30-7ede-47c3-bc09-61edc815dfb8",
+      "name": "H3-22 | JSDF SDA satellite",
+      "net": "2027-02-27T06:50:00Z",
+      "window_start": "2027-02-27T06:50:00Z",
+      "window_end": "2027-02-27T08:30:00Z",
+      "status": {
+        "abbrev": "Go",
+        "name": "Go for Launch",
+        "description": "Current T-0 confirmed by official or reliable sources."
+      },
+      "probability": null,
+      "provider": "Mitsubishi Heavy Industries",
+      "rocket": "H3-22",
+      "mission": {
+        "name": "JSDF SDA satellite",
+        "description": "Dedicated Space Domain Awareness (SDA) satellite for the Japan Self-Defense Forces (JSDF) for monitoring other in-orbit spacecraft, developed in collaboration with JAXA.",
+        "type": "Government/Top Secret",
+        "orbit": "Geostationary Transfer Orbit"
+      },
+      "pad": {
+        "name": "Yoshinobu Launch Complex LP-2",
+        "map_url": "https://www.google.com/maps?q=30.400938,130.97564",
+        "latitude": 30.400938,
+        "longitude": 130.97564,
+        "location": {
+          "name": "Tanegashima Space Center, Japan",
+          "country_code": "JP"
+        }
+      },
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/h3-22_liftoff__image_20251028183835.jpg",
+      "webcasts": [],
+      "webcast_live": false
+    },
+    {
       "id": "0b85fcca-5252-48d7-9ccb-c10b1da9d183",
       "name": "Ariane 62 | Galileo L15 (FOC FM28 & FM31)",
       "net": "2027-02-28T00:00:00Z",
@@ -1256,40 +1251,6 @@
         }
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "webcasts": [],
-      "webcast_live": false
-    },
-    {
-      "id": "2cbdca30-7ede-47c3-bc09-61edc815dfb8",
-      "name": "H3-22 | JSDF SDA satellite",
-      "net": "2027-02-28T00:00:00Z",
-      "window_start": "2027-02-28T00:00:00Z",
-      "window_end": "2027-02-28T00:00:00Z",
-      "status": {
-        "abbrev": "TBD",
-        "name": "To Be Determined",
-        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
-      },
-      "probability": null,
-      "provider": "Mitsubishi Heavy Industries",
-      "rocket": "H3-22",
-      "mission": {
-        "name": "JSDF SDA satellite",
-        "description": "Dedicated Space Domain Awareness (SDA) satellite for the Japan Self-Defense Forces (JSDF) for monitoring other in-orbit spacecraft, developed in collaboration with JAXA.",
-        "type": "Government/Top Secret",
-        "orbit": "Geostationary Transfer Orbit"
-      },
-      "pad": {
-        "name": "Yoshinobu Launch Complex LP-2",
-        "map_url": "https://www.google.com/maps?q=30.400938,130.97564",
-        "latitude": 30.400938,
-        "longitude": 130.97564,
-        "location": {
-          "name": "Tanegashima Space Center, Japan",
-          "country_code": "JP"
-        }
-      },
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/h3-22_liftoff__image_20251028183835.jpg",
       "webcasts": [],
       "webcast_live": false
     },
@@ -2106,6 +2067,40 @@
         }
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
+      "webcasts": [],
+      "webcast_live": false
+    },
+    {
+      "id": "91f5f940-da5a-44de-a10a-b44c59066285",
+      "name": "Vega-C | KOMPSAT-6 & PLATiNO 1",
+      "net": "2027-04-30T00:00:00Z",
+      "window_start": "2027-04-30T00:00:00Z",
+      "window_end": "2027-04-30T00:00:00Z",
+      "status": {
+        "abbrev": "TBD",
+        "name": "To Be Determined",
+        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
+      },
+      "probability": null,
+      "provider": "Avio S.p.A",
+      "rocket": "Vega-C",
+      "mission": {
+        "name": "KOMPSAT-6 & PLATiNO 1",
+        "description": "Korean Multi-purpose Satellite 6 (KOMPSAT-6) is the sixth South Korean Earth observation satellite of the KOMPSAT series. It is equipped with a synthetic aperture radar with a ground resolution between 0.5 and 20 meters.\r\n\r\nPLATiNO 1 is an experimental X-band SAR earth observation satellite project by the Italian Space Agency (ASI), with a radar payload from Thales Alenia Space Italia. The X-band SAR will first operate in passive mode at 619 km altitude, then in active mode after the satellites moves lower to a 410 km orbit.",
+        "type": "Earth Science",
+        "orbit": "Sun-Synchronous Orbit"
+      },
+      "pad": {
+        "name": "Ariane Launch Area 1 (ELV)",
+        "map_url": "https://www.google.com/maps?q=5.236,-52.775",
+        "latitude": 5.236,
+        "longitude": -52.775,
+        "location": {
+          "name": "Guiana Space Centre, French Guiana",
+          "country_code": "GF"
+        }
+      },
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg",
       "webcasts": [],
       "webcast_live": false
     }
