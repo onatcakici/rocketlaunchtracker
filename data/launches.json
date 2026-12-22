@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T15:37:17Z",
+  "generated": "2026-12-22T00:43:02Z",
   "sample": false,
   "count": 60,
   "results": [
@@ -44,23 +44,23 @@
     },
     {
       "id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
-      "name": "Kuaizhou 11 | Unknown Payload",
-      "net": "2026-12-21T18:35:00Z",
+      "name": "Kuaizhou 1A | CentiSpace-1 Group 07-01 & 02",
+      "net": "2026-12-21T18:37:00Z",
       "window_start": "2026-12-21T18:28:00Z",
       "window_end": "2026-12-21T18:50:00Z",
       "status": {
-        "abbrev": "Go",
-        "name": "Go for Launch",
-        "description": "Current T-0 confirmed by official or reliable sources."
+        "abbrev": "Success",
+        "name": "Launch Successful",
+        "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s)."
       },
       "probability": null,
       "provider": "ExPace",
-      "rocket": "Kuaizhou 11",
+      "rocket": "Kuaizhou 1A",
       "mission": {
-        "name": "Unknown Payload",
-        "description": "Details TBD.",
-        "type": "Unknown",
-        "orbit": "Unknown"
+        "name": "CentiSpace-1 Group 07-01 & 02",
+        "description": "2 Chinese commercial small satellites by Beijing-based company Future Navigation for providing GNSS augmentation signals services from LEO. They are part of a planned 160 satellites constellation.",
+        "type": "Navigation",
+        "orbit": "Low Earth Orbit"
       },
       "pad": {
         "name": "Launch Area 95A",
@@ -72,22 +72,22 @@
           "country_code": "CN"
         }
       },
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kuaizhou_11_lif_image_20240520155835.jpg",
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kuaizhou_1a_lau_image_20251206092920.jpeg",
       "webcasts": [],
       "webcast_live": false
     },
     {
       "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
       "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-      "net": "2026-12-21T21:01:35Z",
+      "net": "2026-12-21T21:13:56Z",
       "window_start": "2026-12-21T21:00:00Z",
       "window_end": "2026-12-21T22:15:00Z",
       "status": {
-        "abbrev": "Go",
-        "name": "Go for Launch",
-        "description": "Current T-0 confirmed by official or reliable sources."
+        "abbrev": "Deployed",
+        "name": "Payload Deployed",
+        "description": "Deployment of the payload(s) has been confirmed."
       },
-      "probability": null,
+      "probability": 100,
       "provider": "SpaceX",
       "rocket": "Starship V3",
       "mission": {
@@ -129,14 +129,14 @@
           "url": "https://www.youtube.com/watch?v=fMIxeBzASrA"
         }
       ],
-      "webcast_live": false
+      "webcast_live": true
     },
     {
       "id": "22e117bf-041c-49d5-9d09-7b180036e143",
       "name": "Ariane 62 | Metop-SG B1",
-      "net": "2026-12-22T00:36:00Z",
-      "window_start": "2026-12-22T00:36:00Z",
-      "window_end": "2026-12-22T00:36:00Z",
+      "net": "2026-12-23T00:36:00Z",
+      "window_start": "2026-12-23T00:36:00Z",
+      "window_end": "2026-12-23T00:36:00Z",
       "status": {
         "abbrev": "Go",
         "name": "Go for Launch",
@@ -209,40 +209,6 @@
         }
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
-      "webcasts": [],
-      "webcast_live": false
-    },
-    {
-      "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
-      "name": "Vega-C | IRIDE 1",
-      "net": "2026-12-23T09:44:25Z",
-      "window_start": "2026-12-23T09:44:25Z",
-      "window_end": "2026-12-23T09:44:25Z",
-      "status": {
-        "abbrev": "Go",
-        "name": "Go for Launch",
-        "description": "Current T-0 confirmed by official or reliable sources."
-      },
-      "probability": null,
-      "provider": "Avio S.p.A",
-      "rocket": "Vega-C",
-      "mission": {
-        "name": "IRIDE 1",
-        "description": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
-        "type": "Earth Science",
-        "orbit": "Low Earth Orbit"
-      },
-      "pad": {
-        "name": "Ariane Launch Area 1 (ELV)",
-        "map_url": "https://www.google.com/maps?q=5.236,-52.775",
-        "latitude": 5.236,
-        "longitude": -52.775,
-        "location": {
-          "name": "Guiana Space Centre, French Guiana",
-          "country_code": "GF"
-        }
-      },
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg",
       "webcasts": [],
       "webcast_live": false
     },
@@ -320,6 +286,40 @@
         }
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_2_image_20230803100234.jpeg",
+      "webcasts": [],
+      "webcast_live": false
+    },
+    {
+      "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
+      "name": "Vega-C | IRIDE 1",
+      "net": "2026-12-26T09:44:25Z",
+      "window_start": "2026-12-26T09:44:25Z",
+      "window_end": "2026-12-26T09:44:25Z",
+      "status": {
+        "abbrev": "TBC",
+        "name": "To Be Confirmed",
+        "description": "Awaiting official confirmation - current date is known with some certainty."
+      },
+      "probability": null,
+      "provider": "Avio S.p.A",
+      "rocket": "Vega-C",
+      "mission": {
+        "name": "IRIDE 1",
+        "description": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
+        "type": "Earth Science",
+        "orbit": "Low Earth Orbit"
+      },
+      "pad": {
+        "name": "Ariane Launch Area 1 (ELV)",
+        "map_url": "https://www.google.com/maps?q=5.236,-52.775",
+        "latitude": 5.236,
+        "longitude": -52.775,
+        "location": {
+          "name": "Guiana Space Centre, French Guiana",
+          "country_code": "GF"
+        }
+      },
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg",
       "webcasts": [],
       "webcast_live": false
     },
@@ -1260,6 +1260,40 @@
       "webcast_live": false
     },
     {
+      "id": "2cbdca30-7ede-47c3-bc09-61edc815dfb8",
+      "name": "H3-22 | JSDF SDA satellite",
+      "net": "2027-02-28T00:00:00Z",
+      "window_start": "2027-02-28T00:00:00Z",
+      "window_end": "2027-02-28T00:00:00Z",
+      "status": {
+        "abbrev": "TBD",
+        "name": "To Be Determined",
+        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
+      },
+      "probability": null,
+      "provider": "Mitsubishi Heavy Industries",
+      "rocket": "H3-22",
+      "mission": {
+        "name": "JSDF SDA satellite",
+        "description": "Dedicated Space Domain Awareness (SDA) satellite for the Japan Self-Defense Forces (JSDF) for monitoring other in-orbit spacecraft, developed in collaboration with JAXA.",
+        "type": "Government/Top Secret",
+        "orbit": "Geostationary Transfer Orbit"
+      },
+      "pad": {
+        "name": "Yoshinobu Launch Complex LP-2",
+        "map_url": "https://www.google.com/maps?q=30.400938,130.97564",
+        "latitude": 30.400938,
+        "longitude": 130.97564,
+        "location": {
+          "name": "Tanegashima Space Center, Japan",
+          "country_code": "JP"
+        }
+      },
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/h3-22_liftoff__image_20251028183835.jpg",
+      "webcasts": [],
+      "webcast_live": false
+    },
+    {
       "id": "a5e81552-ecdd-4d89-b6bd-b594e22ca891",
       "name": "New Glenn | Raven-1",
       "net": "2027-02-28T00:00:00Z",
@@ -1732,40 +1766,6 @@
         }
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "webcasts": [],
-      "webcast_live": false
-    },
-    {
-      "id": "2cbdca30-7ede-47c3-bc09-61edc815dfb8",
-      "name": "H3-22 | JSDF SDA satellite",
-      "net": "2027-03-31T00:00:00Z",
-      "window_start": "2027-03-31T00:00:00Z",
-      "window_end": "2027-03-31T00:00:00Z",
-      "status": {
-        "abbrev": "TBD",
-        "name": "To Be Determined",
-        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
-      },
-      "probability": null,
-      "provider": "Mitsubishi Heavy Industries",
-      "rocket": "H3-22",
-      "mission": {
-        "name": "JSDF SDA satellite",
-        "description": "Dedicated Space Domain Awareness (SDA) satellite for the Japan Self-Defense Forces (JSDF) for monitoring other in-orbit spacecraft, developed in collaboration with JAXA.",
-        "type": "Government/Top Secret",
-        "orbit": "Geostationary Transfer Orbit"
-      },
-      "pad": {
-        "name": "Yoshinobu Launch Complex LP-2",
-        "map_url": "https://www.google.com/maps?q=30.400938,130.97564",
-        "latitude": 30.400938,
-        "longitude": 130.97564,
-        "location": {
-          "name": "Tanegashima Space Center, Japan",
-          "country_code": "JP"
-        }
-      },
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/h3-22_liftoff__image_20251028183835.jpg",
       "webcasts": [],
       "webcast_live": false
     },
