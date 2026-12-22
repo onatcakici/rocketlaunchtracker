@@ -1,150 +1,48 @@
 {
-  "generated": "2026-12-22T14:12:18Z",
+  "generated": "2026-12-22T23:13:21Z",
   "sample": false,
   "count": 60,
   "results": [
     {
-      "id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
-      "name": "Kuaizhou 1A | CentiSpace-1 Group 07-01 & 02",
-      "net": "2026-12-21T18:37:00Z",
-      "window_start": "2026-12-21T18:28:00Z",
-      "window_end": "2026-12-21T18:50:00Z",
-      "status": {
-        "abbrev": "Success",
-        "name": "Launch Successful",
-        "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s)."
-      },
-      "probability": null,
-      "provider": "ExPace",
-      "rocket": "Kuaizhou 1A",
-      "mission": {
-        "name": "CentiSpace-1 Group 07-01 & 02",
-        "description": "2 Chinese commercial small satellites by Beijing-based company Future Navigation for providing GNSS augmentation signals services from LEO. They are part of a planned 160 satellites constellation.",
-        "type": "Navigation",
-        "orbit": "Low Earth Orbit"
-      },
-      "pad": {
-        "name": "Launch Area 95A",
-        "map_url": "https://www.google.com/maps?q=40.969117,100.343333",
-        "latitude": 40.969117,
-        "longitude": 100.343333,
-        "location": {
-          "name": "Jiuquan Satellite Launch Center, People's Republic of China",
-          "country_code": "CN"
-        }
-      },
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kuaizhou_1a_lau_image_20251206092920.jpeg",
-      "webcasts": [],
-      "webcast_live": false
-    },
-    {
-      "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
-      "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-      "net": "2026-12-21T21:13:57Z",
-      "window_start": "2026-12-21T21:00:00Z",
-      "window_end": "2026-12-21T22:15:00Z",
-      "status": {
-        "abbrev": "Deployed",
-        "name": "Payload Deployed",
-        "description": "Deployment of the payload(s) has been confirmed."
-      },
-      "probability": 100,
-      "provider": "SpaceX",
-      "rocket": "Starship V3",
-      "mission": {
-        "name": "Starlink Group 31-3 (Starship Flight 16)",
-        "description": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch site at Pad 2 of Starbase by catching.\r\n\r\nThe ship is expected to fly at an altitude approximately 275 km above Earth and complete approximately 14 orbits around the planet for more than 22 hours, with the ship expected to attempt returning back to Starbase, Texas on its launch pad by pad arms catching.\r\n\r\nThe booster’s primary objective on Flight 16 will be executing a successful launch, ascent, stage separation, boostback burn, and return to the launch site for catch. This will potentially become the 1st ever orbital launch vehicle to fully recover all hardware stages.\r\n\r\nStarship will deliver 24 Starlink V3 satellites to orbit, which aim to greatly expand the network's capacity and user speeds. Each Starlink V3 satellite will add 1 Tbps of capacity to the constellation. 3 of the satellites have been modified with a suite of cameras to scan Starship’s heatshield and transmit imagery down to operators.",
-        "type": "Communications",
-        "orbit": "Low Earth Orbit"
-      },
-      "pad": {
-        "name": "Orbital Launch Pad 2",
-        "map_url": "https://www.google.com/maps?q=25.996770,-97.157990",
-        "latitude": 25.99677,
-        "longitude": -97.15799,
-        "location": {
-          "name": "SpaceX Starbase, TX, USA",
-          "country_code": "US"
-        }
-      },
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_20261118092530.jpeg",
-      "webcasts": [
-        {
-          "title": "SpaceX - Starship - Flight 16 - Starlink 31-3 - Pad 2 - Starbase, TX - December 21, 2026",
-          "url": "https://www.youtube.com/watch?v=sZ1Q-9AcoAs"
-        },
-        {
-          "title": "Starship Flight 16",
-          "url": "https://x.com/i/broadcasts/2YRrVkRznZoApm"
-        },
-        {
-          "title": "Watch Live: SpaceX Starship launch plus double catch planned",
-          "url": "https://www.youtube.com/watch?v=7A95TdC6PCg"
-        },
-        {
-          "title": "SPACEX LAUNCHES STARSHIP FLIGHT 16 - Launch & Booster Catch Attempt 2",
-          "url": "https://www.youtube.com/watch?v=Mx-Z-yyhORk"
-        },
-        {
-          "title": "Watch Starship Flight 16 Launch and Booster Catch(?)",
-          "url": "https://www.youtube.com/watch?v=fMIxeBzASrA"
-        }
-      ],
-      "webcast_live": false
-    },
-    {
-      "id": "22e117bf-041c-49d5-9d09-7b180036e143",
-      "name": "Ariane 62 | Metop-SG B1",
-      "net": "2026-12-23T00:36:00Z",
-      "window_start": "2026-12-23T00:36:00Z",
-      "window_end": "2026-12-23T00:36:00Z",
+      "id": "82949491-5117-4e7c-8d48-10304d2868ca",
+      "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
+      "net": "2026-12-22T21:00:00Z",
+      "window_start": "2026-12-22T21:00:00Z",
+      "window_end": "2026-12-23T09:00:00Z",
       "status": {
         "abbrev": "Go",
         "name": "Go for Launch",
         "description": "Current T-0 confirmed by official or reliable sources."
       },
       "probability": null,
-      "provider": "Arianespace",
-      "rocket": "Ariane 62",
+      "provider": "Russian Space Forces",
+      "rocket": "Soyuz 2.1b Fregat",
       "mission": {
-        "name": "Metop-SG B1",
-        "description": "Second of EUMETSAT's second generation of Metop weather satellites.",
-        "type": "Earth Science",
-        "orbit": "Sun-Synchronous Orbit"
+        "name": "Kosmos (EKS 7/Tundra 7?)",
+        "description": "Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC.\r\n\r\nThe Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
+        "type": "Government/Top Secret",
+        "orbit": "Elliptical Orbit"
       },
       "pad": {
-        "name": "Ariane Launch Area 4",
-        "map_url": "https://www.google.com/maps?q=5.256319,-52.786838",
-        "latitude": 5.256319,
-        "longitude": -52.786838,
+        "name": "Unknown Pad",
+        "map_url": "https://www.google.com/maps?q=62.925556,40.577778",
+        "latitude": 62.925556,
+        "longitude": 40.577778,
         "location": {
-          "name": "Guiana Space Centre, French Guiana",
-          "country_code": "GF"
+          "name": "Plesetsk Cosmodrome, Russian Federation",
+          "country_code": "RU"
         }
       },
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_20240711132056.jpeg",
-      "webcasts": [
-        {
-          "title": "Postponed | Flight VA272 | Metop-SGB1 | Ariane 6 | Arianespace",
-          "url": "https://www.youtube.com/watch?v=mBuMJ2oDjbQ"
-        },
-        {
-          "title": "MetOp-SG-B1 launch on Ariane 6 (Official broadcast)",
-          "url": "https://www.youtube.com/watch?v=KctsOOi_jis"
-        },
-        {
-          "title": "Report | Vol VA272 | Metop-SGB1 | Ariane 6 I Arianespace",
-          "url": "https://www.youtube.com/watch?v=PK3ktub36WM"
-        }
-      ],
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz_2.1b_image_20230802085331.jpg",
+      "webcasts": [],
       "webcast_live": false
     },
     {
       "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
       "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
-      "net": "2026-12-23T01:45:00Z",
-      "window_start": "2026-12-23T01:45:00Z",
-      "window_end": "2026-12-23T01:45:00Z",
+      "net": "2026-12-23T04:45:00Z",
+      "window_start": "2026-12-23T04:45:00Z",
+      "window_end": "2026-12-23T04:45:00Z",
       "status": {
         "abbrev": "Go",
         "name": "Go for Launch",
@@ -160,17 +58,22 @@
         "orbit": "Low Earth Orbit"
       },
       "pad": {
-        "name": "Unknown Pad",
-        "map_url": null,
-        "latitude": -39.260881,
-        "longitude": 177.865826,
+        "name": "Rocket Lab Launch Complex 1B",
+        "map_url": "https://www.google.com/maps?q=-39.262833,177.864469",
+        "latitude": -39.262833,
+        "longitude": 177.864469,
         "location": {
           "name": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
           "country_code": "NZ"
         }
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
-      "webcasts": [],
+      "webcasts": [
+        {
+          "title": "Rocket Lab Launch - LOX'd and Loaded",
+          "url": "https://www.youtube.com/watch?v=XXhtGLsOodw"
+        }
+      ],
       "webcast_live": false
     },
     {
@@ -281,40 +184,6 @@
         }
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
-      "webcasts": [],
-      "webcast_live": false
-    },
-    {
-      "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
-      "name": "Vega-C | IRIDE 1",
-      "net": "2026-12-26T09:44:25Z",
-      "window_start": "2026-12-26T09:44:25Z",
-      "window_end": "2026-12-26T09:44:25Z",
-      "status": {
-        "abbrev": "TBC",
-        "name": "To Be Confirmed",
-        "description": "Awaiting official confirmation - current date is known with some certainty."
-      },
-      "probability": null,
-      "provider": "Avio S.p.A",
-      "rocket": "Vega-C",
-      "mission": {
-        "name": "IRIDE 1",
-        "description": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
-        "type": "Earth Science",
-        "orbit": "Low Earth Orbit"
-      },
-      "pad": {
-        "name": "Ariane Launch Area 1 (ELV)",
-        "map_url": "https://www.google.com/maps?q=5.236,-52.775",
-        "latitude": 5.236,
-        "longitude": -52.775,
-        "location": {
-          "name": "Guiana Space Centre, French Guiana",
-          "country_code": "GF"
-        }
-      },
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg",
       "webcasts": [],
       "webcast_live": false
     },
@@ -504,6 +373,40 @@
           "url": "https://x.com/i/broadcasts/2LPlgaVYRjNkQa"
         }
       ],
+      "webcast_live": false
+    },
+    {
+      "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
+      "name": "Vega-C | IRIDE 1",
+      "net": "2026-12-31T00:00:00Z",
+      "window_start": "2026-12-31T00:00:00Z",
+      "window_end": "2026-12-31T00:00:00Z",
+      "status": {
+        "abbrev": "TBD",
+        "name": "To Be Determined",
+        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
+      },
+      "probability": null,
+      "provider": "Avio S.p.A",
+      "rocket": "Vega-C",
+      "mission": {
+        "name": "IRIDE 1",
+        "description": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
+        "type": "Earth Science",
+        "orbit": "Low Earth Orbit"
+      },
+      "pad": {
+        "name": "Ariane Launch Area 1 (ELV)",
+        "map_url": "https://www.google.com/maps?q=5.236,-52.775",
+        "latitude": 5.236,
+        "longitude": -52.775,
+        "location": {
+          "name": "Guiana Space Centre, French Guiana",
+          "country_code": "GF"
+        }
+      },
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg",
+      "webcasts": [],
       "webcast_live": false
     },
     {
@@ -708,6 +611,53 @@
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
       "webcasts": [],
+      "webcast_live": false
+    },
+    {
+      "id": "22e117bf-041c-49d5-9d09-7b180036e143",
+      "name": "Ariane 62 | Metop-SG B1",
+      "net": "2027-01-31T00:00:00Z",
+      "window_start": "2027-01-31T00:00:00Z",
+      "window_end": "2027-01-31T00:00:00Z",
+      "status": {
+        "abbrev": "TBD",
+        "name": "To Be Determined",
+        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
+      },
+      "probability": null,
+      "provider": "Arianespace",
+      "rocket": "Ariane 62",
+      "mission": {
+        "name": "Metop-SG B1",
+        "description": "Second of EUMETSAT's second generation of Metop weather satellites.",
+        "type": "Earth Science",
+        "orbit": "Sun-Synchronous Orbit"
+      },
+      "pad": {
+        "name": "Ariane Launch Area 4",
+        "map_url": "https://www.google.com/maps?q=5.256319,-52.786838",
+        "latitude": 5.256319,
+        "longitude": -52.786838,
+        "location": {
+          "name": "Guiana Space Centre, French Guiana",
+          "country_code": "GF"
+        }
+      },
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_20240711132056.jpeg",
+      "webcasts": [
+        {
+          "title": "Postponed | Flight VA272 | Metop-SGB1 | Ariane 6 | Arianespace",
+          "url": "https://www.youtube.com/watch?v=mBuMJ2oDjbQ"
+        },
+        {
+          "title": "MetOp-SG-B1 launch on Ariane 6 (Official broadcast)",
+          "url": "https://www.youtube.com/watch?v=KctsOOi_jis"
+        },
+        {
+          "title": "Report | Vol VA272 | Metop-SGB1 | Ariane 6 I Arianespace",
+          "url": "https://www.youtube.com/watch?v=PK3ktub36WM"
+        }
+      ],
       "webcast_live": false
     },
     {
@@ -2101,6 +2051,40 @@
         }
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg",
+      "webcasts": [],
+      "webcast_live": false
+    },
+    {
+      "id": "71f2a458-f872-4f82-80d7-c07f9e0a1f97",
+      "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer I",
+      "net": "2027-05-31T00:00:00Z",
+      "window_start": "2027-05-31T00:00:00Z",
+      "window_end": "2027-05-31T00:00:00Z",
+      "status": {
+        "abbrev": "TBD",
+        "name": "To Be Determined",
+        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
+      },
+      "probability": null,
+      "provider": "SpaceX",
+      "rocket": "Falcon 9 Block 5",
+      "mission": {
+        "name": "SDA Tranche 2 Transport Layer I",
+        "description": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer.",
+        "type": "Government/Top Secret",
+        "orbit": "Polar Orbit"
+      },
+      "pad": {
+        "name": "Unknown Pad",
+        "map_url": "https://www.google.com/maps?q=28.458,-80.528",
+        "latitude": 28.458,
+        "longitude": -80.528,
+        "location": {
+          "name": "Cape Canaveral SFS, FL, USA",
+          "country_code": "US"
+        }
+      },
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
       "webcasts": [],
       "webcast_live": false
     }
