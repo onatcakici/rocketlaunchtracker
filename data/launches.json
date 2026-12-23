@@ -1,42 +1,8 @@
 {
-  "generated": "2026-12-23T13:56:32Z",
+  "generated": "2026-12-23T23:06:11Z",
   "sample": false,
   "count": 60,
   "results": [
-    {
-      "id": "82949491-5117-4e7c-8d48-10304d2868ca",
-      "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
-      "net": "2026-12-22T21:00:00Z",
-      "window_start": "2026-12-22T21:00:00Z",
-      "window_end": "2026-12-23T09:00:00Z",
-      "status": {
-        "abbrev": "Go",
-        "name": "Go for Launch",
-        "description": "Current T-0 confirmed by official or reliable sources."
-      },
-      "probability": null,
-      "provider": "Russian Space Forces",
-      "rocket": "Soyuz 2.1b Fregat",
-      "mission": {
-        "name": "Kosmos (EKS 7/Tundra 7?)",
-        "description": "Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC.\r\n\r\nThe Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
-        "type": "Government/Top Secret",
-        "orbit": "Elliptical Orbit"
-      },
-      "pad": {
-        "name": "Unknown Pad",
-        "map_url": "https://www.google.com/maps?q=62.925556,40.577778",
-        "latitude": 62.925556,
-        "longitude": 40.577778,
-        "location": {
-          "name": "Plesetsk Cosmodrome, Russian Federation",
-          "country_code": "RU"
-        }
-      },
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz_2.1b_image_20230802085331.jpg",
-      "webcasts": [],
-      "webcast_live": false
-    },
     {
       "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
       "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
@@ -79,7 +45,7 @@
     {
       "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
       "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-      "net": "2026-12-23T20:02:00Z",
+      "net": "2026-12-23T23:08:47Z",
       "window_start": "2026-12-23T20:02:00Z",
       "window_end": "2026-12-24T00:02:00Z",
       "status": {
@@ -109,15 +75,23 @@
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
       "webcasts": [
         {
-          "title": "GO! - SpaceX - Falcon 9 - Starlink 15-21 - SLC-4E - Vandenberg SFB, CA - Space Affairs Live",
-          "url": "https://www.youtube.com/watch?v=z9uME3O2xHk"
+          "title": "SpaceX Starlink Group 15-21",
+          "url": "https://www.youtube.com/watch?v=Rz3I3dsrDwM"
+        },
+        {
+          "title": "SpaceX Falcon 9 rocket launches from California with 27 Starlink satellites",
+          "url": "https://www.youtube.com/watch?v=tPTZZkW_K4Y"
         },
         {
           "title": "Starlink Mission",
           "url": "https://x.com/i/broadcasts/2dKrPqEaKJeVlP"
+        },
+        {
+          "title": "GO! - SpaceX - Falcon 9 - Starlink 15-21 - SLC-4E - Vandenberg SFB, CA - Space Affairs Live",
+          "url": "https://www.youtube.com/watch?v=z9uME3O2xHk"
         }
       ],
-      "webcast_live": false
+      "webcast_live": true
     },
     {
       "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
@@ -154,40 +128,6 @@
       "webcast_live": false
     },
     {
-      "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
-      "name": "Electron | BlackSky Gen-3 7",
-      "net": "2026-12-26T05:15:00Z",
-      "window_start": "2026-12-26T05:15:00Z",
-      "window_end": "2026-12-26T15:00:00Z",
-      "status": {
-        "abbrev": "TBC",
-        "name": "To Be Confirmed",
-        "description": "Awaiting official confirmation - current date is known with some certainty."
-      },
-      "probability": null,
-      "provider": "Rocket Lab",
-      "rocket": "Electron",
-      "mission": {
-        "name": "BlackSky Gen-3 7",
-        "description": "Note: Payload and customer identities uncertain and is per launch drop zones locations, TBC.\r\n\r\n\r\n7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
-        "type": "Earth Science",
-        "orbit": "Low Earth Orbit"
-      },
-      "pad": {
-        "name": "Unknown Pad",
-        "map_url": null,
-        "latitude": -39.260881,
-        "longitude": 177.865826,
-        "location": {
-          "name": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-          "country_code": "NZ"
-        }
-      },
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
-      "webcasts": [],
-      "webcast_live": false
-    },
-    {
       "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
       "name": "Long March 4B | Unknown Payload",
       "net": "2026-12-26T11:40:00Z",
@@ -218,6 +158,40 @@
         }
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_20251209044050.jpeg",
+      "webcasts": [],
+      "webcast_live": false
+    },
+    {
+      "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
+      "name": "Electron | BlackSky Gen-3 7",
+      "net": "2026-12-26T12:45:00Z",
+      "window_start": "2026-12-26T12:45:00Z",
+      "window_end": "2026-12-26T15:00:00Z",
+      "status": {
+        "abbrev": "Go",
+        "name": "Go for Launch",
+        "description": "Current T-0 confirmed by official or reliable sources."
+      },
+      "probability": null,
+      "provider": "Rocket Lab",
+      "rocket": "Electron",
+      "mission": {
+        "name": "BlackSky Gen-3 7",
+        "description": "Note: Payload and customer identities uncertain and is per launch drop zones locations, TBC.\r\n\r\n\r\n7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
+        "type": "Earth Science",
+        "orbit": "Low Earth Orbit"
+      },
+      "pad": {
+        "name": "Unknown Pad",
+        "map_url": null,
+        "latitude": -39.260881,
+        "longitude": 177.865826,
+        "location": {
+          "name": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+          "country_code": "NZ"
+        }
+      },
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
       "webcasts": [],
       "webcast_live": false
     },
@@ -299,37 +273,42 @@
       "webcast_live": false
     },
     {
-      "id": "2827cda3-4066-4607-a3f5-2baac564cafd",
-      "name": "Long March 12 | SatNet LEO Group TBD?",
-      "net": "2026-12-28T20:00:00Z",
-      "window_start": "2026-12-28T20:00:00Z",
-      "window_end": "2026-12-28T23:00:00Z",
+      "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
+      "name": "Vega-C | IRIDE 1",
+      "net": "2026-12-28T09:44:25Z",
+      "window_start": "2026-12-28T09:44:25Z",
+      "window_end": "2026-12-28T09:44:25Z",
       "status": {
-        "abbrev": "TBC",
-        "name": "To Be Confirmed",
-        "description": "Awaiting official confirmation - current date is known with some certainty."
+        "abbrev": "Go",
+        "name": "Go for Launch",
+        "description": "Current T-0 confirmed by official or reliable sources."
       },
       "probability": null,
-      "provider": "China Aerospace Science and Technology Corporation",
-      "rocket": "Long March 12",
+      "provider": "Avio S.p.A",
+      "rocket": "Vega-C",
       "mission": {
-        "name": "SatNet LEO Group TBD?",
-        "description": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites.",
-        "type": "Communications",
+        "name": "IRIDE 1",
+        "description": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
+        "type": "Earth Science",
         "orbit": "Low Earth Orbit"
       },
       "pad": {
-        "name": "Commercial LC-2",
-        "map_url": "https://www.google.com/maps?q=19.59755,110.936481",
-        "latitude": 19.59755,
-        "longitude": 110.936481,
+        "name": "Ariane Launch Area 1 (ELV)",
+        "map_url": "https://www.google.com/maps?q=5.236,-52.775",
+        "latitude": 5.236,
+        "longitude": -52.775,
         "location": {
-          "name": "Wenchang Space Launch Site, People's Republic of China",
-          "country_code": "CN"
+          "name": "Guiana Space Centre, French Guiana",
+          "country_code": "GF"
         }
       },
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-12_on_its_la_image_20241128132937.jpg",
-      "webcasts": [],
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg",
+      "webcasts": [
+        {
+          "title": "IRIDE satellite launch on Vega-C (Official broadcast)",
+          "url": "https://www.youtube.com/watch?v=Y4-I-_FLO8w"
+        }
+      ],
       "webcast_live": false
     },
     {
@@ -376,8 +355,8 @@
       "webcast_live": false
     },
     {
-      "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
-      "name": "Vega-C | IRIDE 1",
+      "id": "82949491-5117-4e7c-8d48-10304d2868ca",
+      "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
       "net": "2026-12-31T00:00:00Z",
       "window_start": "2026-12-31T00:00:00Z",
       "window_end": "2026-12-31T00:00:00Z",
@@ -387,59 +366,25 @@
         "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
       },
       "probability": null,
-      "provider": "Avio S.p.A",
-      "rocket": "Vega-C",
+      "provider": "Russian Space Forces",
+      "rocket": "Soyuz 2.1b Fregat",
       "mission": {
-        "name": "IRIDE 1",
-        "description": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
-        "type": "Earth Science",
-        "orbit": "Low Earth Orbit"
+        "name": "Kosmos (EKS 7/Tundra 7?)",
+        "description": "Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC.\r\n\r\nThe Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
+        "type": "Government/Top Secret",
+        "orbit": "Elliptical Orbit"
       },
       "pad": {
-        "name": "Ariane Launch Area 1 (ELV)",
-        "map_url": "https://www.google.com/maps?q=5.236,-52.775",
-        "latitude": 5.236,
-        "longitude": -52.775,
+        "name": "Unknown Pad",
+        "map_url": "https://www.google.com/maps?q=62.925556,40.577778",
+        "latitude": 62.925556,
+        "longitude": 40.577778,
         "location": {
-          "name": "Guiana Space Centre, French Guiana",
-          "country_code": "GF"
+          "name": "Plesetsk Cosmodrome, Russian Federation",
+          "country_code": "RU"
         }
       },
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg",
-      "webcasts": [],
-      "webcast_live": false
-    },
-    {
-      "id": "dc570565-4dcf-4ab9-8174-bf88efef477f",
-      "name": "Long March 12A | Flight 2",
-      "net": "2026-12-31T00:00:00Z",
-      "window_start": "2026-12-31T00:00:00Z",
-      "window_end": "2026-12-31T00:00:00Z",
-      "status": {
-        "abbrev": "TBD",
-        "name": "To Be Determined",
-        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
-      },
-      "probability": null,
-      "provider": "China Aerospace Science and Technology Corporation",
-      "rocket": "Long March 12A",
-      "mission": {
-        "name": "Flight 2",
-        "description": "Second test launch of CASC/SAST’s Long March 12A rocket. Payload identities are TBD.",
-        "type": "Test Flight",
-        "orbit": "Low Earth Orbit"
-      },
-      "pad": {
-        "name": "Long March 12 series Pad",
-        "map_url": "https://www.google.com/maps?q=40.891596,100.217289",
-        "latitude": 40.891596,
-        "longitude": 100.217289,
-        "location": {
-          "name": "Jiuquan Satellite Launch Center, People's Republic of China",
-          "country_code": "CN"
-        }
-      },
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_12a__image_20251224005749.jpg",
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz_2.1b_image_20230802085331.jpg",
       "webcasts": [],
       "webcast_live": false
     },
@@ -508,6 +453,40 @@
         }
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/h3-30_f6_liftof_image_20261120032629.jpg",
+      "webcasts": [],
+      "webcast_live": false
+    },
+    {
+      "id": "2827cda3-4066-4607-a3f5-2baac564cafd",
+      "name": "Long March 12 | SatNet LEO Group TBD?",
+      "net": "2027-01-16T14:00:00Z",
+      "window_start": "2027-01-16T14:00:00Z",
+      "window_end": "2027-01-16T18:00:00Z",
+      "status": {
+        "abbrev": "TBC",
+        "name": "To Be Confirmed",
+        "description": "Awaiting official confirmation - current date is known with some certainty."
+      },
+      "probability": null,
+      "provider": "China Aerospace Science and Technology Corporation",
+      "rocket": "Long March 12",
+      "mission": {
+        "name": "SatNet LEO Group TBD?",
+        "description": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites.",
+        "type": "Communications",
+        "orbit": "Low Earth Orbit"
+      },
+      "pad": {
+        "name": "Commercial LC-2",
+        "map_url": "https://www.google.com/maps?q=19.59755,110.936481",
+        "latitude": 19.59755,
+        "longitude": 110.936481,
+        "location": {
+          "name": "Wenchang Space Launch Site, People's Republic of China",
+          "country_code": "CN"
+        }
+      },
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-12_on_its_la_image_20241128132937.jpg",
       "webcasts": [],
       "webcast_live": false
     },
@@ -2085,6 +2064,40 @@
         }
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
+      "webcasts": [],
+      "webcast_live": false
+    },
+    {
+      "id": "00e88b18-f8d1-4dbc-84e1-5e5067fdf0c6",
+      "name": "Electron | PolSIR-1",
+      "net": "2027-06-30T00:00:00Z",
+      "window_start": "2027-06-30T00:00:00Z",
+      "window_end": "2027-06-30T00:00:00Z",
+      "status": {
+        "abbrev": "TBD",
+        "name": "To Be Determined",
+        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
+      },
+      "probability": null,
+      "provider": "Rocket Lab",
+      "rocket": "Electron",
+      "mission": {
+        "name": "PolSIR-1",
+        "description": "The PoISIR (Polarized Submillimeter Ice-cloud Radiometer) mission will help provide a better understanding of ice clouds that form at high altitudes throughout tropical and subtropical regions.\r\n\r\nConsisting of two small satellites, both of PoISIR’s 16U CubeSats have a scientific instrument designed to measure a specific spectrum of electromagnetic radiation, which will determine how the amount of ice in tropical clouds rises and falls during the day, as well as how the ice changes connect to larger storms. The instruments also will help determine how ice clouds affect sunlight and heat radiation throughout the day. \r\n\r\nThe pair of CubeSats will fly in orbits separated by several hours to observe the pattern of cloud ice content changes over a day. This information will help researchers make more accurate weather predictions.",
+        "type": "Earth Science",
+        "orbit": "Low Earth Orbit"
+      },
+      "pad": {
+        "name": "Unknown Pad",
+        "map_url": null,
+        "latitude": -39.260881,
+        "longitude": 177.865826,
+        "location": {
+          "name": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+          "country_code": "NZ"
+        }
+      },
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
       "webcasts": [],
       "webcast_live": false
     }
