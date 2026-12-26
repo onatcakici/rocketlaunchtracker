@@ -1,27 +1,61 @@
 {
-  "generated": "2026-12-26T06:02:57Z",
+  "generated": "2026-12-26T13:17:39Z",
   "sample": false,
   "count": 60,
   "results": [
     {
+      "id": "82949491-5117-4e7c-8d48-10304d2868ca",
+      "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
+      "net": "2026-12-26T05:30:00Z",
+      "window_start": "2026-12-25T21:00:00Z",
+      "window_end": "2026-12-26T09:00:00Z",
+      "status": {
+        "abbrev": "Success",
+        "name": "Launch Successful",
+        "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s)."
+      },
+      "probability": null,
+      "provider": "Russian Space Forces",
+      "rocket": "Soyuz 2.1b Fregat",
+      "mission": {
+        "name": "Kosmos (EKS 7/Tundra 7?)",
+        "description": "Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC.\r\n\r\nThe Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
+        "type": "Government/Top Secret",
+        "orbit": "Elliptical Orbit"
+      },
+      "pad": {
+        "name": "43/4 (43R)",
+        "map_url": "https://www.google.com/maps?q=62.92883,40.457098",
+        "latitude": 62.92883,
+        "longitude": 40.457098,
+        "location": {
+          "name": "Plesetsk Cosmodrome, Russian Federation",
+          "country_code": "RU"
+        }
+      },
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz_2.1b_image_20230802085331.jpg",
+      "webcasts": [],
+      "webcast_live": false
+    },
+    {
       "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
-      "name": "Long March 4B | Unknown Payload",
+      "name": "Long March 4B | Yaogan 56-04 to 09",
       "net": "2026-12-26T11:40:00Z",
       "window_start": "2026-12-26T11:32:00Z",
       "window_end": "2026-12-26T11:54:00Z",
       "status": {
-        "abbrev": "Go",
-        "name": "Go for Launch",
-        "description": "Current T-0 confirmed by official or reliable sources."
+        "abbrev": "Success",
+        "name": "Launch Successful",
+        "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s)."
       },
       "probability": null,
       "provider": "China Aerospace Science and Technology Corporation",
       "rocket": "Long March 4B",
       "mission": {
-        "name": "Unknown Payload",
-        "description": "Details TBD.",
-        "type": "Unknown",
-        "orbit": "Unknown"
+        "name": "Yaogan 56-04 to 09",
+        "description": "6 Chinese military “remote sensing” satellite of unknown purposes.",
+        "type": "Government/Top Secret",
+        "orbit": "Low Earth Orbit"
       },
       "pad": {
         "name": "Launch Area 94 (SLS-2 / 603)",
@@ -232,40 +266,6 @@
           "url": "https://x.com/i/broadcasts/2VNzaXJAnLvKld"
         }
       ],
-      "webcast_live": false
-    },
-    {
-      "id": "82949491-5117-4e7c-8d48-10304d2868ca",
-      "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
-      "net": "2026-12-31T00:00:00Z",
-      "window_start": "2026-12-31T00:00:00Z",
-      "window_end": "2026-12-31T00:00:00Z",
-      "status": {
-        "abbrev": "TBD",
-        "name": "To Be Determined",
-        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
-      },
-      "probability": null,
-      "provider": "Russian Space Forces",
-      "rocket": "Soyuz 2.1b Fregat",
-      "mission": {
-        "name": "Kosmos (EKS 7/Tundra 7?)",
-        "description": "Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC.\r\n\r\nThe Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
-        "type": "Government/Top Secret",
-        "orbit": "Elliptical Orbit"
-      },
-      "pad": {
-        "name": "Unknown Pad",
-        "map_url": "https://www.google.com/maps?q=62.925556,40.577778",
-        "latitude": 62.925556,
-        "longitude": 40.577778,
-        "location": {
-          "name": "Plesetsk Cosmodrome, Russian Federation",
-          "country_code": "RU"
-        }
-      },
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz_2.1b_image_20230802085331.jpg",
-      "webcasts": [],
       "webcast_live": false
     },
     {
@@ -737,40 +737,6 @@
       "webcast_live": false
     },
     {
-      "id": "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67",
-      "name": "Falcon Heavy | Griffin Mission One",
-      "net": "2027-01-31T00:00:00Z",
-      "window_start": "2027-01-31T00:00:00Z",
-      "window_end": "2027-01-31T00:00:00Z",
-      "status": {
-        "abbrev": "TBD",
-        "name": "To Be Determined",
-        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
-      },
-      "probability": null,
-      "provider": "SpaceX",
-      "rocket": "Falcon Heavy",
-      "mission": {
-        "name": "Griffin Mission One",
-        "description": "Demonstration flight of the Astrobotic Griffin lander and its engines, initially contracted for the NASA VIPER (Volatiles Investigating Polar Exploration Rover) mission. The vacated payload spot will now host the FLIP (FLEX Lunar Innovation Platform) lunar rover from Astrolab.",
-        "type": "Lunar Exploration",
-        "orbit": "Lunar Orbit"
-      },
-      "pad": {
-        "name": "Launch Complex 39A",
-        "map_url": "https://www.google.com/maps?q=28.60822681,-80.60428186",
-        "latitude": 28.60822681,
-        "longitude": -80.60428186,
-        "location": {
-          "name": "Kennedy Space Center, FL, USA",
-          "country_code": "US"
-        }
-      },
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_heavy_image_20220129192819.jpeg",
-      "webcasts": [],
-      "webcast_live": false
-    },
-    {
       "id": "e59ff9a4-f72f-4841-8546-3c94346ecdba",
       "name": "SSLV | AayulSAT-1A & others",
       "net": "2027-01-31T00:00:00Z",
@@ -1107,6 +1073,40 @@
         }
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
+      "webcasts": [],
+      "webcast_live": false
+    },
+    {
+      "id": "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67",
+      "name": "Falcon Heavy | Griffin Mission One",
+      "net": "2027-02-28T00:00:00Z",
+      "window_start": "2027-02-28T00:00:00Z",
+      "window_end": "2027-02-28T00:00:00Z",
+      "status": {
+        "abbrev": "TBD",
+        "name": "To Be Determined",
+        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
+      },
+      "probability": null,
+      "provider": "SpaceX",
+      "rocket": "Falcon Heavy",
+      "mission": {
+        "name": "Griffin Mission One",
+        "description": "Demonstration flight of the Astrobotic Griffin lander and its engines, initially contracted for the NASA VIPER (Volatiles Investigating Polar Exploration Rover) mission. The vacated payload spot will now host the FLIP (FLEX Lunar Innovation Platform) lunar rover from Astrolab.",
+        "type": "Lunar Exploration",
+        "orbit": "Lunar Orbit"
+      },
+      "pad": {
+        "name": "Launch Complex 39A",
+        "map_url": "https://www.google.com/maps?q=28.60822681,-80.60428186",
+        "latitude": 28.60822681,
+        "longitude": -80.60428186,
+        "location": {
+          "name": "Kennedy Space Center, FL, USA",
+          "country_code": "US"
+        }
+      },
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_heavy_image_20220129192819.jpeg",
       "webcasts": [],
       "webcast_live": false
     },
