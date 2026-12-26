@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-26T13:17:39Z",
+  "generated": "2026-12-26T21:57:20Z",
   "sample": false,
   "count": 60,
   "results": [
     {
       "id": "82949491-5117-4e7c-8d48-10304d2868ca",
-      "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
-      "net": "2026-12-26T05:30:00Z",
+      "name": "Soyuz 2.1b/Fregat | Kosmos 2626? (EKS 7/Tundra 7)",
+      "net": "2026-12-26T03:30:00Z",
       "window_start": "2026-12-25T21:00:00Z",
       "window_end": "2026-12-26T09:00:00Z",
       "status": {
@@ -18,8 +18,8 @@
       "provider": "Russian Space Forces",
       "rocket": "Soyuz 2.1b Fregat",
       "mission": {
-        "name": "Kosmos (EKS 7/Tundra 7?)",
-        "description": "Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC.\r\n\r\nThe Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
+        "name": "Kosmos 2626? (EKS 7/Tundra 7)",
+        "description": "Note: Payload identity and launch time are tentative, based on actual orbit parameters. Kosmos designation uncertain.\r\n\r\nThe Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
         "type": "Government/Top Secret",
         "orbit": "Elliptical Orbit"
       },
@@ -74,7 +74,7 @@
     {
       "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
       "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-      "net": "2026-12-26T20:00:00Z",
+      "net": "2026-12-26T22:28:02Z",
       "window_start": "2026-12-26T19:18:00Z",
       "window_end": "2026-12-26T23:18:00Z",
       "status": {
@@ -106,6 +106,10 @@
         {
           "title": "SpaceX Starlink Group 15-21",
           "url": "https://www.youtube.com/watch?v=usLQWdGPMII"
+        },
+        {
+          "title": "SpaceX Falcon 9 rocket launches from California with 27 Starlink satellites",
+          "url": "https://www.youtube.com/watch?v=YQo5e6UHRyY"
         },
         {
           "title": "Starlink Mission",
@@ -258,10 +262,6 @@
           "url": "https://www.youtube.com/watch?v=uIQvVStUl_k"
         },
         {
-          "title": "GO! - SpaceX - Falcon 9 - USSF-494 - SLC-4E - Vandenberg SFB, CA - Space Affairs Live",
-          "url": "https://www.youtube.com/watch?v=V8VS5QP2HAQ"
-        },
-        {
           "title": "USSF-494 Mission",
           "url": "https://x.com/i/broadcasts/2VNzaXJAnLvKld"
         }
@@ -303,10 +303,6 @@
         {
           "title": "SpaceX Starlink Group 15-19",
           "url": "https://www.youtube.com/watch?v=MZD8P9Wz-BY"
-        },
-        {
-          "title": "GO! - SpaceX - Falcon 9 - Starlink 15-19 - SLC-4E - Vandenberg SFB, CA - Space Affairs Live",
-          "url": "https://www.youtube.com/watch?v=sS0NXLyR0k4"
         },
         {
           "title": "Starlink Mission",
@@ -601,40 +597,6 @@
       "webcast_live": false
     },
     {
-      "id": "de3d5d91-f115-4a86-b923-203a91a08735",
-      "name": "Falcon 9 Block 5 | Axiom Space Mission 5",
-      "net": "2027-01-31T00:00:00Z",
-      "window_start": "2027-01-31T00:00:00Z",
-      "window_end": "2027-01-31T00:00:00Z",
-      "status": {
-        "abbrev": "TBD",
-        "name": "To Be Determined",
-        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
-      },
-      "probability": null,
-      "provider": "SpaceX",
-      "rocket": "Falcon 9 Block 5",
-      "mission": {
-        "name": "Axiom Space Mission 5",
-        "description": "This is a Crew Dragon flight for a private company Axiom Space. The mission will carry a professionally trained commander alongside three private astronauts to and from the International Space Station for a month.",
-        "type": "Tourism",
-        "orbit": "Low Earth Orbit"
-      },
-      "pad": {
-        "name": "Space Launch Complex 40",
-        "map_url": "https://www.google.com/maps?q=28.56194122,-80.57735736",
-        "latitude": 28.56194122,
-        "longitude": -80.57735736,
-        "location": {
-          "name": "Cape Canaveral SFS, FL, USA",
-          "country_code": "US"
-        }
-      },
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20210525170218.jpeg",
-      "webcasts": [],
-      "webcast_live": false
-    },
-    {
       "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
       "name": "Falcon 9 Block 5 | NROL-195",
       "net": "2027-01-31T00:00:00Z",
@@ -665,74 +627,6 @@
         }
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_20241024165956.jpg",
-      "webcasts": [],
-      "webcast_live": false
-    },
-    {
-      "id": "542a51bb-2351-48b9-98c5-9db130fb4c29",
-      "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer C",
-      "net": "2027-01-31T00:00:00Z",
-      "window_start": "2027-01-31T00:00:00Z",
-      "window_end": "2027-01-31T00:00:00Z",
-      "status": {
-        "abbrev": "TBD",
-        "name": "To Be Determined",
-        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
-      },
-      "probability": null,
-      "provider": "SpaceX",
-      "rocket": "Falcon 9 Block 5",
-      "mission": {
-        "name": "SDA Tranche 2 Transport Layer C",
-        "description": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer.",
-        "type": "Government/Top Secret",
-        "orbit": "Polar Orbit"
-      },
-      "pad": {
-        "name": "Unknown Pad",
-        "map_url": "https://www.google.com/maps?q=28.458,-80.528",
-        "latitude": 28.458,
-        "longitude": -80.528,
-        "location": {
-          "name": "Cape Canaveral SFS, FL, USA",
-          "country_code": "US"
-        }
-      },
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "webcasts": [],
-      "webcast_live": false
-    },
-    {
-      "id": "5276b922-e440-466b-9b19-5851a2d67e75",
-      "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer F",
-      "net": "2027-01-31T00:00:00Z",
-      "window_start": "2027-01-31T00:00:00Z",
-      "window_end": "2027-01-31T00:00:00Z",
-      "status": {
-        "abbrev": "TBD",
-        "name": "To Be Determined",
-        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
-      },
-      "probability": null,
-      "provider": "SpaceX",
-      "rocket": "Falcon 9 Block 5",
-      "mission": {
-        "name": "SDA Tranche 2 Transport Layer F",
-        "description": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer.",
-        "type": "Government/Top Secret",
-        "orbit": "Polar Orbit"
-      },
-      "pad": {
-        "name": "Space Launch Complex 4E",
-        "map_url": "https://www.google.com/maps?q=34.632,-120.611",
-        "latitude": 34.632,
-        "longitude": -120.611,
-        "location": {
-          "name": "Vandenberg SFB, CA, USA",
-          "country_code": "US"
-        }
-      },
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
       "webcasts": [],
       "webcast_live": false
     },
@@ -975,40 +869,6 @@
       "webcast_live": false
     },
     {
-      "id": "3624047e-9891-420b-820f-7db4a7570383",
-      "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer G",
-      "net": "2027-02-28T00:00:00Z",
-      "window_start": "2027-02-28T00:00:00Z",
-      "window_end": "2027-02-28T00:00:00Z",
-      "status": {
-        "abbrev": "TBD",
-        "name": "To Be Determined",
-        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
-      },
-      "probability": null,
-      "provider": "SpaceX",
-      "rocket": "Falcon 9 Block 5",
-      "mission": {
-        "name": "SDA Tranche 2 Transport Layer G",
-        "description": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer.",
-        "type": "Government/Top Secret",
-        "orbit": "Polar Orbit"
-      },
-      "pad": {
-        "name": "Space Launch Complex 4E",
-        "map_url": "https://www.google.com/maps?q=34.632,-120.611",
-        "latitude": 34.632,
-        "longitude": -120.611,
-        "location": {
-          "name": "Vandenberg SFB, CA, USA",
-          "country_code": "US"
-        }
-      },
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "webcasts": [],
-      "webcast_live": false
-    },
-    {
       "id": "8d066e3a-ed12-4997-a5f4-3bc13cf5c8a2",
       "name": "Falcon 9 Block 5 | SICRAL 3A",
       "net": "2027-02-28T00:00:00Z",
@@ -1209,40 +1069,6 @@
         }
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20220301072106.jpeg",
-      "webcasts": [],
-      "webcast_live": false
-    },
-    {
-      "id": "cedcc397-f2c2-439f-9bed-b983669fc205",
-      "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer H",
-      "net": "2027-03-31T00:00:00Z",
-      "window_start": "2027-03-31T00:00:00Z",
-      "window_end": "2027-03-31T00:00:00Z",
-      "status": {
-        "abbrev": "TBD",
-        "name": "To Be Determined",
-        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
-      },
-      "probability": null,
-      "provider": "SpaceX",
-      "rocket": "Falcon 9 Block 5",
-      "mission": {
-        "name": "SDA Tranche 2 Transport Layer H",
-        "description": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer.",
-        "type": "Government/Top Secret",
-        "orbit": "Polar Orbit"
-      },
-      "pad": {
-        "name": "Space Launch Complex 4E",
-        "map_url": "https://www.google.com/maps?q=34.632,-120.611",
-        "latitude": 34.632,
-        "longitude": -120.611,
-        "location": {
-          "name": "Vandenberg SFB, CA, USA",
-          "country_code": "US"
-        }
-      },
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
       "webcasts": [],
       "webcast_live": false
     },
@@ -1961,40 +1787,6 @@
       "webcast_live": false
     },
     {
-      "id": "71f2a458-f872-4f82-80d7-c07f9e0a1f97",
-      "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer I",
-      "net": "2027-05-31T00:00:00Z",
-      "window_start": "2027-05-31T00:00:00Z",
-      "window_end": "2027-05-31T00:00:00Z",
-      "status": {
-        "abbrev": "TBD",
-        "name": "To Be Determined",
-        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
-      },
-      "probability": null,
-      "provider": "SpaceX",
-      "rocket": "Falcon 9 Block 5",
-      "mission": {
-        "name": "SDA Tranche 2 Transport Layer I",
-        "description": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer.",
-        "type": "Government/Top Secret",
-        "orbit": "Polar Orbit"
-      },
-      "pad": {
-        "name": "Unknown Pad",
-        "map_url": "https://www.google.com/maps?q=28.458,-80.528",
-        "latitude": 28.458,
-        "longitude": -80.528,
-        "location": {
-          "name": "Cape Canaveral SFS, FL, USA",
-          "country_code": "US"
-        }
-      },
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "webcasts": [],
-      "webcast_live": false
-    },
-    {
       "id": "00e88b18-f8d1-4dbc-84e1-5e5067fdf0c6",
       "name": "Electron | PolSIR-1",
       "net": "2027-06-30T00:00:00Z",
@@ -2093,6 +1885,210 @@
         }
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
+      "webcasts": [],
+      "webcast_live": false
+    },
+    {
+      "id": "7e8171b8-5c83-4cac-85a3-fe83f276034c",
+      "name": "Falcon 9 Block 5 | Transporter 20 (Dedicated SSO Rideshare)",
+      "net": "2027-06-30T00:00:00Z",
+      "window_start": "2027-06-30T00:00:00Z",
+      "window_end": "2027-06-30T00:00:00Z",
+      "status": {
+        "abbrev": "TBD",
+        "name": "To Be Determined",
+        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
+      },
+      "probability": null,
+      "provider": "SpaceX",
+      "rocket": "Falcon 9 Block 5",
+      "mission": {
+        "name": "Transporter 20 (Dedicated SSO Rideshare)",
+        "description": "Dedicated rideshare flight to a sun-synchronous orbit with dozens of small microsatellites and nanosatellites for commercial and government customers.",
+        "type": "Dedicated Rideshare",
+        "orbit": "Sun-Synchronous Orbit"
+      },
+      "pad": {
+        "name": "Space Launch Complex 4E",
+        "map_url": "https://www.google.com/maps?q=34.632,-120.611",
+        "latitude": 34.632,
+        "longitude": -120.611,
+        "location": {
+          "name": "Vandenberg SFB, CA, USA",
+          "country_code": "US"
+        }
+      },
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
+      "webcasts": [],
+      "webcast_live": false
+    },
+    {
+      "id": "48a578ae-7a03-4597-9348-6ec95b4c01d3",
+      "name": "New Glenn | Blue Origin HLS LEO Demo",
+      "net": "2027-06-30T00:00:00Z",
+      "window_start": "2027-06-30T00:00:00Z",
+      "window_end": "2027-06-30T00:00:00Z",
+      "status": {
+        "abbrev": "TBD",
+        "name": "To Be Determined",
+        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
+      },
+      "probability": null,
+      "provider": "Blue Origin",
+      "rocket": "New Glenn",
+      "mission": {
+        "name": "Blue Origin HLS LEO Demo",
+        "description": "The Blue Moon HLS pathfinder spacecraft in support of NASA's Artemis III mission in Low Earth Orbit will be a modified Blue Moon Mark 1 vehicle equipped with a docking mechanism, a crew cabin and environmental control systems on board. This Blue Moon HLS will launch before the Artemis III Orion has launched into LEO aboard SLS. Once docked, Orion and Blue Moon will spend about two days docked together for tests and technology demonstrations, with the Artemis III crew scheduled to enter the lander.",
+        "type": "Human Exploration",
+        "orbit": "Low Earth Orbit"
+      },
+      "pad": {
+        "name": "Launch Complex 36A",
+        "map_url": "https://www.google.com/maps?q=28.4705556,-80.542194",
+        "latitude": 28.4705556,
+        "longitude": -80.542194,
+        "location": {
+          "name": "Cape Canaveral SFS, FL, USA",
+          "country_code": "US"
+        }
+      },
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/new_glenn_on_lc_image_20240313170026.jpeg",
+      "webcasts": [],
+      "webcast_live": false
+    },
+    {
+      "id": "8034d81b-af96-460c-a7b7-5c8e7f1a1d86",
+      "name": "SLS Block 1 | Artemis III",
+      "net": "2027-06-30T00:00:00Z",
+      "window_start": "2027-06-30T00:00:00Z",
+      "window_end": "2027-06-30T00:00:00Z",
+      "status": {
+        "abbrev": "TBD",
+        "name": "To Be Determined",
+        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
+      },
+      "probability": null,
+      "provider": "National Aeronautics and Space Administration",
+      "rocket": "Space Launch System Block 1",
+      "mission": {
+        "name": "Artemis III",
+        "description": "Artemis III is the second crew mission as part of the Artemis program. Artemis III will send a crew of 4 on a Low Earth Orbit mission, with the Orion rendezvous and dock with one or both commercial lunar landers in development by SpaceX and Blue Origin, performing in-space tests of the docked vehicles, integrated checkout of life support, communications, and propulsion systems, as well as tests of the new Extravehicular Activity (xEVA) suits.",
+        "type": "Human Exploration",
+        "orbit": "Low Earth Orbit"
+      },
+      "pad": {
+        "name": "Launch Complex 39B",
+        "map_url": "https://www.google.com/maps?q=28.62711233,-80.62101503",
+        "latitude": 28.62711233,
+        "longitude": -80.62101503,
+        "location": {
+          "name": "Kennedy Space Center, FL, USA",
+          "country_code": "US"
+        }
+      },
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/space_launch_sy_image_20260405204639.jpg",
+      "webcasts": [],
+      "webcast_live": false
+    },
+    {
+      "id": "b97ec300-56b8-49b1-9a17-43b06bcae6f1",
+      "name": "Starship | SpaceX HLS LEO Demo",
+      "net": "2027-06-30T00:00:00Z",
+      "window_start": "2027-06-30T00:00:00Z",
+      "window_end": "2027-06-30T00:00:00Z",
+      "status": {
+        "abbrev": "TBD",
+        "name": "To Be Determined",
+        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
+      },
+      "probability": null,
+      "provider": "SpaceX",
+      "rocket": "Starship",
+      "mission": {
+        "name": "SpaceX HLS LEO Demo",
+        "description": "The Starship HLS pathfinder spacecraft in support of NASA's Artemis III mission in Low Earth Orbit will be a Version 3 vehicle equipped with a docking mechanism, but with no crew cabin or environmental control systems on board. This Starship HLS will launch after the Artemis III Orion has launched into LEO aboard SLS, and has completed its demonstrations with Blue Origin's Blue Moon lander. Once docked, Orion and Starship will spend about a day connected for checkouts and testing.",
+        "type": "Human Exploration",
+        "orbit": "Low Earth Orbit"
+      },
+      "pad": {
+        "name": "Launch Complex 39A Starship Pad",
+        "map_url": "https://www.google.com/maps?q=28.60822681,-80.60428186",
+        "latitude": 28.60822681,
+        "longitude": -80.60428186,
+        "location": {
+          "name": "Kennedy Space Center, FL, USA",
+          "country_code": "US"
+        }
+      },
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_on_the_image_20250111100520.jpg",
+      "webcasts": [],
+      "webcast_live": false
+    },
+    {
+      "id": "02e34864-4363-4056-b884-9d4a7a9cd5e8",
+      "name": "Falcon 9 Block 5 | Trinity",
+      "net": "2027-06-30T00:00:00Z",
+      "window_start": "2027-06-30T00:00:00Z",
+      "window_end": "2027-06-30T00:00:00Z",
+      "status": {
+        "abbrev": "TBD",
+        "name": "To Be Determined",
+        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
+      },
+      "probability": null,
+      "provider": "SpaceX",
+      "rocket": "Falcon 9 Block 5",
+      "mission": {
+        "name": "Trinity",
+        "description": "Trinity is a three-spacecraft mission from US satellite manufacturer K2 Space, with each satellite deploying to a different orbital regime to prove out K2 Space’s multi-orbit satellite platform. 2 satellites will be dropped off in LEO, 1 remaining in LEO for a period before raising itself to MEO, while the other will immediately begin climbing to MEO and will aim to complete orbit raising within 90 days. The 3rd satellite will be launched directly into a geostationary transfer orbit.",
+        "type": "Technology",
+        "orbit": "Geostationary Transfer Orbit"
+      },
+      "pad": {
+        "name": "Unknown Pad",
+        "map_url": "https://www.google.com/maps?q=28.458,-80.528",
+        "latitude": 28.458,
+        "longitude": -80.528,
+        "location": {
+          "name": "Cape Canaveral SFS, FL, USA",
+          "country_code": "US"
+        }
+      },
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
+      "webcasts": [],
+      "webcast_live": false
+    },
+    {
+      "id": "a2234679-5efe-4a00-9aff-cf82dbac22b0",
+      "name": "H3-24 | HTV-X2",
+      "net": "2027-06-30T00:00:00Z",
+      "window_start": "2027-06-30T00:00:00Z",
+      "window_end": "2027-06-30T00:00:00Z",
+      "status": {
+        "abbrev": "TBD",
+        "name": "To Be Determined",
+        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
+      },
+      "probability": null,
+      "provider": "Mitsubishi Heavy Industries",
+      "rocket": "H3-24",
+      "mission": {
+        "name": "HTV-X2",
+        "description": "Second flight of the upgraded Japanese HTV-X spacecraft designed to resupply the International Space Station.",
+        "type": "Resupply",
+        "orbit": "Low Earth Orbit"
+      },
+      "pad": {
+        "name": "Yoshinobu Launch Complex LP-2",
+        "map_url": "https://www.google.com/maps?q=30.400938,130.97564",
+        "latitude": 30.400938,
+        "longitude": 130.97564,
+        "location": {
+          "name": "Tanegashima Space Center, Japan",
+          "country_code": "JP"
+        }
+      },
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/h3-24_liftoff__image_20251028184029.jpeg",
       "webcasts": [],
       "webcast_live": false
     }
