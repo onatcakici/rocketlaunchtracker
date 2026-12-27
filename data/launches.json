@@ -1,42 +1,8 @@
 {
-  "generated": "2026-12-26T21:57:20Z",
+  "generated": "2026-12-27T05:53:52Z",
   "sample": false,
   "count": 60,
   "results": [
-    {
-      "id": "82949491-5117-4e7c-8d48-10304d2868ca",
-      "name": "Soyuz 2.1b/Fregat | Kosmos 2626? (EKS 7/Tundra 7)",
-      "net": "2026-12-26T03:30:00Z",
-      "window_start": "2026-12-25T21:00:00Z",
-      "window_end": "2026-12-26T09:00:00Z",
-      "status": {
-        "abbrev": "Success",
-        "name": "Launch Successful",
-        "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s)."
-      },
-      "probability": null,
-      "provider": "Russian Space Forces",
-      "rocket": "Soyuz 2.1b Fregat",
-      "mission": {
-        "name": "Kosmos 2626? (EKS 7/Tundra 7)",
-        "description": "Note: Payload identity and launch time are tentative, based on actual orbit parameters. Kosmos designation uncertain.\r\n\r\nThe Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
-        "type": "Government/Top Secret",
-        "orbit": "Elliptical Orbit"
-      },
-      "pad": {
-        "name": "43/4 (43R)",
-        "map_url": "https://www.google.com/maps?q=62.92883,40.457098",
-        "latitude": 62.92883,
-        "longitude": 40.457098,
-        "location": {
-          "name": "Plesetsk Cosmodrome, Russian Federation",
-          "country_code": "RU"
-        }
-      },
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz_2.1b_image_20230802085331.jpg",
-      "webcasts": [],
-      "webcast_live": false
-    },
     {
       "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
       "name": "Long March 4B | Yaogan 56-04 to 09",
@@ -78,9 +44,9 @@
       "window_start": "2026-12-26T19:18:00Z",
       "window_end": "2026-12-26T23:18:00Z",
       "status": {
-        "abbrev": "Go",
-        "name": "Go for Launch",
-        "description": "Current T-0 confirmed by official or reliable sources."
+        "abbrev": "Success",
+        "name": "Launch Successful",
+        "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s)."
       },
       "probability": null,
       "provider": "SpaceX",
@@ -120,20 +86,20 @@
     },
     {
       "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
-      "name": "Smart Dragon 3 | Geely Constellation Group 07?",
-      "net": "2026-12-27T00:50:00Z",
+      "name": "Smart Dragon 3 | Geely Constellation Group 07",
+      "net": "2026-12-27T00:51:00Z",
       "window_start": "2026-12-27T00:41:00Z",
       "window_end": "2026-12-27T01:02:00Z",
       "status": {
-        "abbrev": "Go",
-        "name": "Go for Launch",
-        "description": "Current T-0 confirmed by official or reliable sources."
+        "abbrev": "Success",
+        "name": "Launch Successful",
+        "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s)."
       },
       "probability": null,
       "provider": "China Rocket Co. Ltd.",
       "rocket": "Smart Dragon 3",
       "mission": {
-        "name": "Geely Constellation Group 07?",
+        "name": "Geely Constellation Group 07",
         "description": "12 LEO communications satellites for Chinese car manufacturer Geely Automotive for testing autonomous driving/inter-vehicle communication services. They also carry payloads for ocean observation.",
         "type": "Communications",
         "orbit": "Low Earth Orbit"
@@ -149,7 +115,12 @@
         }
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/smart_dragon_3__image_20240925074606.jpg",
-      "webcasts": [],
+      "webcasts": [
+        {
+          "title": "微博直播",
+          "url": "https://weibo.com/l/wblive/p/show/1022:2321325380658007769309"
+        }
+      ],
       "webcast_live": false
     },
     {
@@ -218,6 +189,10 @@
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg",
       "webcasts": [
+        {
+          "title": "Vega C | Flight VV31 | IRIDE Nimbus SAR | Avio",
+          "url": "https://www.youtube.com/watch?v=bWJNVIyAQ1U"
+        },
         {
           "title": "IRIDE satellite launch on Vega-C (Official broadcast)",
           "url": "https://www.youtube.com/watch?v=Y4-I-_FLO8w"
@@ -2089,6 +2064,40 @@
         }
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/h3-24_liftoff__image_20251028184029.jpeg",
+      "webcasts": [],
+      "webcast_live": false
+    },
+    {
+      "id": "cb926da0-0247-4534-845f-76c1d3e093f4",
+      "name": "H3-30 | IGS Optical 9",
+      "net": "2027-06-30T00:00:00Z",
+      "window_start": "2027-06-30T00:00:00Z",
+      "window_end": "2027-06-30T00:00:00Z",
+      "status": {
+        "abbrev": "TBD",
+        "name": "To Be Determined",
+        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
+      },
+      "probability": null,
+      "provider": "Mitsubishi Heavy Industries",
+      "rocket": "H3-30",
+      "mission": {
+        "name": "IGS Optical 9",
+        "description": "The IGS Optical 9 is a Japanese optical reconnaissance satellite. The satellite is operated by the Cabinet Satellite Information Center. The satellite serves both Japan's national defense and civil natural disaster monitoring.",
+        "type": "Government/Top Secret",
+        "orbit": "Sun-Synchronous Orbit"
+      },
+      "pad": {
+        "name": "Yoshinobu Launch Complex LP-2",
+        "map_url": "https://www.google.com/maps?q=30.400938,130.97564",
+        "latitude": 30.400938,
+        "longitude": 130.97564,
+        "location": {
+          "name": "Tanegashima Space Center, Japan",
+          "country_code": "JP"
+        }
+      },
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/h3-30_f6_liftof_image_20261120032629.jpg",
       "webcasts": [],
       "webcast_live": false
     }
