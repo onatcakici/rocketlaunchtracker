@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T13:28:39Z",
+  "generated": "2026-12-27T22:23:01Z",
   "sample": false,
   "count": 60,
   "results": [
@@ -91,29 +91,29 @@
     },
     {
       "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
-      "name": "Electron | BlackSky Gen-3 7",
-      "net": "2026-12-27T12:45:00Z",
+      "name": "Electron | The Fast And The Curious (BlackSky Gen-3 7)",
+      "net": "2026-12-27T13:56:00Z",
       "window_start": "2026-12-27T12:15:00Z",
       "window_end": "2026-12-27T15:00:00Z",
       "status": {
-        "abbrev": "Go",
-        "name": "Go for Launch",
-        "description": "Current T-0 confirmed by official or reliable sources."
+        "abbrev": "Success",
+        "name": "Launch Successful",
+        "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s)."
       },
       "probability": null,
       "provider": "Rocket Lab",
       "rocket": "Electron",
       "mission": {
-        "name": "BlackSky Gen-3 7",
-        "description": "Note: Payload and customer identities uncertain and is per launch drop zones locations, TBC.\r\n\r\n\r\n7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
+        "name": "The Fast And The Curious (BlackSky Gen-3 7)",
+        "description": "Note: Payload and customer identities were not publicly announced.\r\n\r\n7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
         "type": "Earth Science",
         "orbit": "Low Earth Orbit"
       },
       "pad": {
-        "name": "Unknown Pad",
-        "map_url": null,
-        "latitude": -39.260881,
-        "longitude": 177.865826,
+        "name": "Rocket Lab Launch Complex 1A",
+        "map_url": "https://www.google.com/maps?q=-39.262833,177.864469",
+        "latitude": -39.262833,
+        "longitude": 177.864469,
         "location": {
           "name": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
           "country_code": "NZ"
