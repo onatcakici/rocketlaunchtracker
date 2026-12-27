@@ -1,42 +1,8 @@
 {
-  "generated": "2026-12-27T05:53:52Z",
+  "generated": "2026-12-27T13:28:39Z",
   "sample": false,
   "count": 60,
   "results": [
-    {
-      "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
-      "name": "Long March 4B | Yaogan 56-04 to 09",
-      "net": "2026-12-26T11:40:00Z",
-      "window_start": "2026-12-26T11:32:00Z",
-      "window_end": "2026-12-26T11:54:00Z",
-      "status": {
-        "abbrev": "Success",
-        "name": "Launch Successful",
-        "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s)."
-      },
-      "probability": null,
-      "provider": "China Aerospace Science and Technology Corporation",
-      "rocket": "Long March 4B",
-      "mission": {
-        "name": "Yaogan 56-04 to 09",
-        "description": "6 Chinese military “remote sensing” satellite of unknown purposes.",
-        "type": "Government/Top Secret",
-        "orbit": "Low Earth Orbit"
-      },
-      "pad": {
-        "name": "Launch Area 94 (SLS-2 / 603)",
-        "map_url": "https://www.google.com/maps?q=40.960482,100.298059",
-        "latitude": 40.960482,
-        "longitude": 100.298059,
-        "location": {
-          "name": "Jiuquan Satellite Launch Center, People's Republic of China",
-          "country_code": "CN"
-        }
-      },
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_20251209044050.jpeg",
-      "webcasts": [],
-      "webcast_live": false
-    },
     {
       "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
       "name": "Falcon 9 Block 5 | Starlink Group 15-21",
@@ -126,7 +92,7 @@
     {
       "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
       "name": "Electron | BlackSky Gen-3 7",
-      "net": "2026-12-27T12:15:00Z",
+      "net": "2026-12-27T12:45:00Z",
       "window_start": "2026-12-27T12:15:00Z",
       "window_end": "2026-12-27T15:00:00Z",
       "status": {
@@ -2098,6 +2064,40 @@
         }
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/h3-30_f6_liftof_image_20261120032629.jpg",
+      "webcasts": [],
+      "webcast_live": false
+    },
+    {
+      "id": "13db71e3-2f7e-4a95-8d51-b096bac36e74",
+      "name": "PSLV-CA | ISSA-J1",
+      "net": "2027-06-30T00:00:00Z",
+      "window_start": "2027-06-30T00:00:00Z",
+      "window_end": "2027-06-30T00:00:00Z",
+      "status": {
+        "abbrev": "TBD",
+        "name": "To Be Determined",
+        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
+      },
+      "probability": null,
+      "provider": "Indian Space Research Organization",
+      "rocket": "PSLV-CA",
+      "mission": {
+        "name": "ISSA-J1",
+        "description": "Astroscale's ISSA-J1 (In-situ Space Situational Awareness-Japan 1) mission will diagnose and inspect two large satellite debris in orbit by imaging and diagnosing them in close proximity after rendezvous. The satellite is built on Astroscale’s heritage in rendezvous and proximity operations, inspection and characterization capabilities",
+        "type": "Technology",
+        "orbit": "Low Earth Orbit"
+      },
+      "pad": {
+        "name": "Unknown Pad",
+        "map_url": "https://www.google.com/maps?q=13.733,80.235",
+        "latitude": 13.733,
+        "longitude": 80.235,
+        "location": {
+          "name": "Satish Dhawan Space Centre, India",
+          "country_code": "IN"
+        }
+      },
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/pslv_image_20230730102956.jpeg",
       "webcasts": [],
       "webcast_live": false
     }
