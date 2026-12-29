@@ -1,55 +1,12 @@
 {
-  "generated": "2026-12-29T07:16:55Z",
+  "generated": "2026-12-29T20:03:04Z",
   "sample": false,
   "count": 60,
   "results": [
     {
-      "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
-      "name": "Vega-C | IRIDE 1",
-      "net": "2026-12-28T09:44:25Z",
-      "window_start": "2026-12-28T09:44:25Z",
-      "window_end": "2026-12-28T09:44:25Z",
-      "status": {
-        "abbrev": "Success",
-        "name": "Launch Successful",
-        "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s)."
-      },
-      "probability": null,
-      "provider": "Avio S.p.A",
-      "rocket": "Vega-C",
-      "mission": {
-        "name": "IRIDE 1",
-        "description": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
-        "type": "Earth Science",
-        "orbit": "Low Earth Orbit"
-      },
-      "pad": {
-        "name": "Ariane Launch Area 1 (ELV)",
-        "map_url": "https://www.google.com/maps?q=5.236,-52.775",
-        "latitude": 5.236,
-        "longitude": -52.775,
-        "location": {
-          "name": "Guiana Space Centre, French Guiana",
-          "country_code": "GF"
-        }
-      },
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg",
-      "webcasts": [
-        {
-          "title": "Vega C | Flight VV31 | IRIDE Nimbus SAR | Avio",
-          "url": "https://www.youtube.com/watch?v=bWJNVIyAQ1U"
-        },
-        {
-          "title": "IRIDE satellite launch on Vega-C (Official broadcast)",
-          "url": "https://www.youtube.com/watch?v=Y4-I-_FLO8w"
-        }
-      ],
-      "webcast_live": false
-    },
-    {
       "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
       "name": "Falcon 9 Block 5 | USSF-494",
-      "net": "2026-12-30T01:20:00Z",
+      "net": "2026-12-30T01:28:11Z",
       "window_start": "2026-12-30T01:20:00Z",
       "window_end": "2026-12-30T05:20:00Z",
       "status": {
@@ -81,6 +38,10 @@
         {
           "title": "SpaceX USSF-494",
           "url": "https://www.youtube.com/watch?v=uIQvVStUl_k"
+        },
+        {
+          "title": "SpaceX Falcon 9 rocket launches from California on secretive mission for U.S. Space Force",
+          "url": "https://www.youtube.com/watch?v=kHD2ATjdk3g"
         },
         {
           "title": "USSF-494 Mission",
@@ -207,9 +168,9 @@
       "window_start": "2027-01-19T19:35:00Z",
       "window_end": "2027-01-19T19:35:00Z",
       "status": {
-        "abbrev": "TBC",
-        "name": "To Be Confirmed",
-        "description": "Awaiting official confirmation - current date is known with some certainty."
+        "abbrev": "Go",
+        "name": "Go for Launch",
+        "description": "Current T-0 confirmed by official or reliable sources."
       },
       "probability": null,
       "provider": "United Launch Alliance",
@@ -813,9 +774,9 @@
       },
       "pad": {
         "name": "Launch Complex 36A",
-        "map_url": "https://www.google.com/maps?q=28.4705556,-80.542194",
-        "latitude": 28.4705556,
-        "longitude": -80.542194,
+        "map_url": "https://www.google.com/maps?q=28.471819,-80.538195",
+        "latitude": 28.471819,
+        "longitude": -80.538195,
         "location": {
           "name": "Cape Canaveral SFS, FL, USA",
           "country_code": "US"
@@ -1255,9 +1216,9 @@
       },
       "pad": {
         "name": "Launch Complex 36A",
-        "map_url": "https://www.google.com/maps?q=28.4705556,-80.542194",
-        "latitude": 28.4705556,
-        "longitude": -80.542194,
+        "map_url": "https://www.google.com/maps?q=28.471819,-80.538195",
+        "latitude": 28.471819,
+        "longitude": -80.538195,
         "location": {
           "name": "Cape Canaveral SFS, FL, USA",
           "country_code": "US"
@@ -1289,9 +1250,9 @@
       },
       "pad": {
         "name": "Launch Complex 36A",
-        "map_url": "https://www.google.com/maps?q=28.4705556,-80.542194",
-        "latitude": 28.4705556,
-        "longitude": -80.542194,
+        "map_url": "https://www.google.com/maps?q=28.471819,-80.538195",
+        "latitude": 28.471819,
+        "longitude": -80.538195,
         "location": {
           "name": "Cape Canaveral SFS, FL, USA",
           "country_code": "US"
@@ -1323,9 +1284,9 @@
       },
       "pad": {
         "name": "Space Launch Complex 14",
-        "map_url": "https://www.google.com/maps?q=28.49103,-80.54687",
-        "latitude": 28.49103,
-        "longitude": -80.54687,
+        "map_url": "https://www.google.com/maps?q=28.491125,-80.547175",
+        "latitude": 28.491125,
+        "longitude": -80.547175,
         "location": {
           "name": "Cape Canaveral SFS, FL, USA",
           "country_code": "US"
@@ -1765,9 +1726,9 @@
       },
       "pad": {
         "name": "Launch Complex 36A",
-        "map_url": "https://www.google.com/maps?q=28.4705556,-80.542194",
-        "latitude": 28.4705556,
-        "longitude": -80.542194,
+        "map_url": "https://www.google.com/maps?q=28.471819,-80.538195",
+        "latitude": 28.471819,
+        "longitude": -80.538195,
         "location": {
           "name": "Cape Canaveral SFS, FL, USA",
           "country_code": "US"
@@ -2080,6 +2041,40 @@
         }
       },
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vulcan_image_20240107162928.jpeg",
+      "webcasts": [],
+      "webcast_live": false
+    },
+    {
+      "id": "a67b40f9-cfcc-4614-a355-a156280b4bb3",
+      "name": "Vulcan VC4L | Dream Chaser CRS 2 Flight 1",
+      "net": "2027-06-30T00:00:00Z",
+      "window_start": "2027-06-30T00:00:00Z",
+      "window_end": "2027-06-30T00:00:00Z",
+      "status": {
+        "abbrev": "TBD",
+        "name": "To Be Determined",
+        "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources."
+      },
+      "probability": null,
+      "provider": "United Launch Alliance",
+      "rocket": "Vulcan VC4L",
+      "mission": {
+        "name": "Dream Chaser CRS 2 Flight 1",
+        "description": "First flight of the Dream Chaser Spaceplane, on a free-flying mission in Low Earth Orbit.",
+        "type": "Test Flight",
+        "orbit": "Low Earth Orbit"
+      },
+      "pad": {
+        "name": "Space Launch Complex 41",
+        "map_url": "https://www.google.com/maps?q=28.58341025,-80.58303644",
+        "latitude": 28.58341025,
+        "longitude": -80.58303644,
+        "location": {
+          "name": "Cape Canaveral SFS, FL, USA",
+          "country_code": "US"
+        }
+      },
+      "image": null,
       "webcasts": [],
       "webcast_live": false
     }
